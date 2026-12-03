@@ -38,7 +38,10 @@
     "source": "来源",
     "contribText": "在 {agentsFile} 或 {toolsFile} 中添加或修正条目，并提交附有官方来源链接的 pull request。README 由这些文件生成，请勿手动编辑。参见 {contribFile}。",
     "translationNote": "本 README 译自英文 README，内容与英文版一致。",
-    "repoLink": "仓库"
+    "repoLink": "仓库",
+    "thNeed": "需求",
+    "thPick": "推荐",
+    "thWhere": "其他运行环境"
   },
   "agents": {
     "Aider": {

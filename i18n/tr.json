@@ -38,7 +38,10 @@
     "source": "Kaynak",
     "contribText": "{agentsFile} veya {toolsFile} dosyasında bir girdi ekleyin ya da düzeltin ve resmi kaynağa bağlantı içeren bir pull request açın. README dosyaları bu dosyalardan üretilir; elle düzenlemeyin. Bkz. {contribFile}.",
     "translationNote": "Bu README, İngilizce README'nin çevirisidir; içerdiği bilgiler İngilizce sürümle aynıdır.",
-    "repoLink": "repo"
+    "repoLink": "repo",
+    "thNeed": "İhtiyacınız",
+    "thPick": "Öneri",
+    "thWhere": "Başka nerede çalışır"
   },
   "agents": {
     "Aider": {

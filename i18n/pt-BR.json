@@ -38,7 +38,10 @@
     "source": "Fonte",
     "contribText": "Adicione ou corrija uma entrada em {agentsFile} ou {toolsFile} e abra um pull request com um link para a fonte oficial. Os READMEs são gerados a partir desses arquivos; não os edite manualmente. Veja {contribFile}.",
     "translationNote": "Este README é uma tradução do README em inglês; as informações são as mesmas da versão em inglês.",
-    "repoLink": "repositório"
+    "repoLink": "repositório",
+    "thNeed": "Se você quer",
+    "thPick": "Experimente",
+    "thWhere": "Também roda em"
   },
   "agents": {
     "Aider": {

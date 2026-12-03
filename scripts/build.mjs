@@ -61,6 +61,7 @@ const ui = {
   qpAway: '**Keeps working while you\'re away:** {claudeweb}, {codexcloud}, {copilotcloud}, {devin}, {jules}.',
   qpMany: '**Several agents at once:** see {manyLink}.',
   thAgent: 'Agent', thStands: 'What stands out', thModels: 'Models', thMcp: 'MCP', thPrice: 'Price', thLicense: 'License', thStars: '★', thUpdated: 'Updated',
+  thNeed: 'If you want', thPick: 'Try', thWhere: 'Also runs in',
   whereElse: 'Where else each agent runs',
   installIntro: 'Official one-line installs for macOS and Linux. For Windows and other options, follow the link to each agent\'s docs.',
   installShow: 'Show install commands',
@@ -106,26 +107,51 @@ const cell = s => String(s ?? '').replace(/\|/g, '\\|');
 const byName = (a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
 const slug = s => s.toLowerCase().trim().replace(/[^\p{L}\p{N}\- ]/gu, '').replace(/ /g, '-');
 const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => vars[k] ?? m);
-const link = name => { const a = allAgents.find(x => x.name === name); return `[${name}](${a.url})`; };
+// Quick picks name agents in plain text: the tables right below link them, and awesome-lint rejects repeated links.
+const link = name => { if (!allAgents.some(x => x.name === name)) throw new Error(`unknown agent ${name}`); return name; };
+
+// Tables with aligned pipes, as awesome-lint expects.
+const mdTable = (head, align, rows) => {
+  const len = s => [...s].length;
+  const w = head.map((h, i) => Math.max(3, len(h), ...rows.map(r => len(r[i]))));
+  const pad = (s, i) => {
+    const gap = w[i] - len(s);
+    if (align[i] === 'r') return ' '.repeat(gap) + s;
+    if (align[i] === 'c') return ' '.repeat(gap >> 1) + s + ' '.repeat(gap - (gap >> 1));
+    return s + ' '.repeat(gap);
+  };
+  const line = r => '| ' + r.map(pad).join(' | ') + ' |';
+  const sep = '| ' + w.map((n, i) => align[i] === 'c' ? ':' + '-'.repeat(n - 2) + ':' : align[i] === 'r' ? '-'.repeat(n - 1) + ':' : '-'.repeat(n)).join(' | ') + ' |';
+  return [line(head), sep, ...rows.map(line)].join('\n');
+};
 
 function render({ code, t }) {
   const u = t.ui;
+  // The same URL may appear only once; later mentions become plain text.
+  const used = new Set();
+  const lnk = (text, href) => {
+    const k = href.replace(/\/$/, '').toLowerCase();
+    if (used.has(k)) return text;
+    used.add(k);
+    return `[${text}](${href})`;
+  };
   const tr = a => ({ ...a, ...t.agents[a.name] });
   const langBar = langs.map(l => l.code === code ? `**${l.t.ui.language}**` : `[${l.t.ui.language}](${l.file})`).join(' · ');
 
-  const table = list => [
-    `| ${u.thAgent} | ${u.thStands} | ${u.thModels} | ${u.thMcp} | ${u.thPrice} | ${u.thLicense} | ${u.thStars} | ${u.thUpdated} |`,
-    '|---|---|---|:-:|---|---|--:|---|',
-    ...[...list].sort(byName).map(tr).map(a => {
-      const stars = a.repo ? `[${fmtStars(a.stars) || u.repoLink}](https://github.com/${a.repo})` : '—';
-      return `| [${cell(a.name)}](${a.url}) | ${cell(a.note)} | ${cell(a.models)} | ${a.mcp ? '✓' : '—'} | ${cell(a.price)} | ${cell(a.license)} | ${stars} | ${a.pushed || '—'} |`;
-    })
-  ].join('\n');
+  const table = list => mdTable(
+    [u.thAgent, u.thStands, u.thModels, u.thMcp, u.thPrice, u.thLicense, u.thStars, u.thUpdated],
+    ['l', 'l', 'l', 'c', 'l', 'l', 'r', 'l'],
+    [...list].sort(byName).map(tr).map(a => [
+      lnk(cell(a.name), a.url), cell(a.note), cell(a.models), a.mcp ? '✓' : '—', cell(a.price), cell(a.license),
+      a.repo ? lnk(fmtStars(a.stars) || u.repoLink, `https://github.com/${a.repo}`) : '—', a.pushed || '—'
+    ])
+  );
 
-  const also = list => [...list].sort(byName).map(tr).filter(a => a.also).map(a => `- **${a.name}**: ${a.also}`).join('\n');
+  const also = list => mdTable([u.thAgent, u.thWhere], ['l', 'l'],
+    [...list].sort(byName).map(tr).filter(a => a.also).map(a => [cell(a.name), cell(a.also)]));
 
   const installBlock = [...allAgents].sort(byName).map(a =>
-    a.install ? `**[${a.name}](${a.url})**\n\n\`\`\`sh\n${a.install}\n\`\`\`` : null
+    a.install ? `**${a.name}**\n\n\`\`\`sh\n${a.install}\n\`\`\`` : null
   ).filter(Boolean).join('\n\n');
 
   const toolSection = g => `### ${t.groups[g.title]}\n\n` + g.items.map(x => {
@@ -135,11 +161,11 @@ function render({ code, t }) {
     return `- [${x.name}](${href})${repo}${s} - ${t.tools[x.name]}`;
   }).join('\n');
 
-  const changes = [
-    `| ${u.thWas} | ${u.thNow} | ${u.thWhen} | ${u.thDetails} |`,
-    '|---|---|---|---|',
-    ...agents.changes.map(c => { const x = t.changes[c.was]; return `| ${cell(x.was)} | ${cell(x.now)} | ${cell(x.when)} | ${cell(x.detail)} [${u.source}](${c.source}) |`; })
-  ].join('\n');
+  const changes = mdTable([u.thWas, u.thNow, u.thWhen, u.thDetails], ['l', 'l', 'l', 'l'],
+    agents.changes.map(c => {
+      const x = t.changes[c.was];
+      return [cell(x.was), cell(x.now), cell(x.when), `${cell(x.detail)} ${lnk(u.source, c.source)}`];
+    }));
 
   const manyTitle = t.groups['Run several agents side by side'];
   const qp = {
@@ -147,19 +173,26 @@ function render({ code, t }) {
     opencode: link('OpenCode'), goose: link('goose'), codewhale: link('Codewhale'), cline: link('Cline'), kilo: link('Kilo Code'),
     aider: link('Aider'), claude: link('Claude Code'), codex: link('Codex CLI'), copilot: link('Copilot CLI'), kimi: link('Kimi Code CLI'), qwen: link('Qwen Code'),
     claudeweb: link('Claude Code on the web'), codexcloud: link('Codex cloud'), copilotcloud: link('Copilot cloud agent'), devin: link('Devin'), jules: link('Jules'),
-    manyLink: `[${manyTitle}](#${slug(manyTitle)})`
+    manyLink: `*${manyTitle}*`
   };
 
   const toc = [
-    [u.quickPicks], [u.terminal], [u.editor], [u.cloud], [u.install], [u.toolsTitle], [u.changesTitle], [u.contributing]
+    [u.quickPicks], [u.terminal], [u.editor], [u.cloud], [u.install], [u.toolsTitle], [u.changesTitle]
   ].map(([h]) => {
     const line = `- [${h}](#${slug(h)})`;
     return h === u.toolsTitle ? line + '\n' + tools.groups.map(g => `  - [${t.groups[g.title]}](#${slug(t.groups[g.title])})`).join('\n') : line;
   }).join('\n');
 
-  return `<p align="center"><img src="assets/banner.svg" alt="Awesome Coding Agents" width="100%"></p>
+  // Quick picks strings look like "**Label:** picks"; split them into a two-column table.
+  const picks = mdTable([u.thNeed, u.thPick], ['l', 'l'],
+    [u.qpFree, u.qpByok, u.qpLocal, u.qpSubs, u.qpAway, u.qpMany].map(s => {
+      const m = fill(s, qp).match(/^\*\*(.+?)\*\*\s*(.*)$/);
+      return [cell(m[1].replace(/\s*[:：]\s*$/, '')), cell(m[2])];
+    }));
 
-# Awesome Coding Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+  return `# Awesome Coding Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+<p align="center"><img src="assets/banner.svg" alt="Awesome Coding Agents" width="100%"></p>
 
 ${langBar}
 
@@ -173,7 +206,7 @@ ${toc}
 
 ## ${u.quickPicks}
 
-${[u.qpFree, u.qpByok, u.qpLocal, u.qpSubs, u.qpAway, u.qpMany].map(s => '- ' + fill(s, qp)).join('\n')}
+${picks}
 
 ## ${u.terminal}
 
@@ -216,10 +249,6 @@ ${changes}
 ## ${u.contributing}
 
 ${fill(u.contribText, { agentsFile: '[`data/agents.json`](data/agents.json)', toolsFile: '[`data/tools.json`](data/tools.json)', contribFile: '[CONTRIBUTING.md](CONTRIBUTING.md)' })}
-
-## ${u.license}
-
-[CC0 1.0](LICENSE)
 `;
 }
 

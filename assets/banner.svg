@@ -1,51 +1,89 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
-  <title id="t">Awesome Coding Agents</title>
-  <desc id="d">Terminal, editor and cloud coding agents, compared side by side.</desc>
+  <title id="t">Which AI coding agent should you use?</title>
+  <desc id="d">40+ terminal, editor and cloud coding agents compared on price, models, MCP support and license. Stars and activity refresh daily.</desc>
   <rect width="1280" height="400" rx="16" fill="#ffffff"/>
   <rect x="0.5" y="0.5" width="1279" height="399" rx="16" fill="none" stroke="#dfe2e8"/>
 
+  <!-- Message -->
   <g font-family="Georgia, 'Times New Roman', serif" fill="#10131a">
-    <text x="64" y="150" font-size="64" font-weight="700" letter-spacing="-1.5">Awesome</text>
-    <text x="64" y="222" font-size="64" font-weight="700" letter-spacing="-1.5">Coding Agents</text>
-    <text x="66" y="276" font-size="24" fill="#555b68">Terminal, editor and cloud agents,</text>
-    <text x="66" y="308" font-size="24" fill="#555b68">compared side by side.</text>
+    <text x="64" y="112" font-size="50" font-weight="700" letter-spacing="-1">Which AI coding agent</text>
+    <text x="64" y="172" font-size="50" font-weight="700" letter-spacing="-1">should you use?</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#4a5060" font-size="22">
+    <text x="66" y="226">40+ terminal, editor and cloud agents,</text>
+    <text x="66" y="256">compared side by side.</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#10131a">
+    <g fill="none" stroke="#c9ced8" stroke-width="1.5">
+      <rect x="64" y="290" width="70" height="34" rx="17"/>
+      <rect x="144" y="290" width="84" height="34" rx="17"/>
+      <rect x="238" y="290" width="64" height="34" rx="17"/>
+      <rect x="312" y="290" width="88" height="34" rx="17"/>
+    </g>
+    <text x="99" y="313" text-anchor="middle">Price</text>
+    <text x="186" y="313" text-anchor="middle">Models</text>
+    <text x="270" y="313" text-anchor="middle">MCP</text>
+    <text x="356" y="313" text-anchor="middle">License</text>
+    <circle cx="424" cy="307" r="5" fill="#1a7f37"/>
+    <text x="436" y="313" fill="#4a5060">Updated daily</text>
   </g>
 
-  <!-- Terminal -->
-  <g transform="translate(560 92)">
-    <rect width="200" height="216" rx="10" fill="#ffffff" stroke="#10131a" stroke-width="3"/>
-    <path d="M0 34h200" stroke="#10131a" stroke-width="3"/>
-    <g fill="#dfe2e8"><circle cx="20" cy="17" r="5"/><circle cx="38" cy="17" r="5"/><circle cx="56" cy="17" r="5"/></g>
-    <path d="M22 66l14 10-14 10" fill="none" stroke="#c1121f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="46" y="70" width="84" height="10" rx="3" fill="#10131a"/>
-    <g fill="#dfe2e8"><rect x="22" y="104" width="150" height="9" rx="3"/><rect x="22" y="124" width="120" height="9" rx="3"/><rect x="22" y="144" width="138" height="9" rx="3"/></g>
-    <rect x="22" y="170" width="12" height="20" fill="#c1121f"/>
-    <text x="100" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#10131a">Terminal</text>
-  </g>
+  <!-- Comparison table drawing -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">
+    <rect x="680" y="52" width="540" height="296" rx="12" fill="#ffffff" stroke="#10131a" stroke-width="2.5"/>
+    <path d="M680 100h540" stroke="#10131a" stroke-width="2"/>
+    <g fill="#10131a" font-weight="700">
+      <text x="704" y="83">Agent</text>
+      <text x="852" y="83">Type</text>
+      <text x="982" y="83">Price</text>
+      <text x="1088" y="83" text-anchor="middle">MCP</text>
+      <text x="1196" y="83" text-anchor="end">★</text>
+    </g>
+    <g stroke="#e6e8ee" stroke-width="1.5">
+      <path d="M680 149h540M680 198h540M680 247h540M680 296h540"/>
+    </g>
 
-  <!-- Editor -->
-  <g transform="translate(800 92)">
-    <rect width="200" height="216" rx="10" fill="#ffffff" stroke="#10131a" stroke-width="3"/>
-    <path d="M58 0v216" stroke="#10131a" stroke-width="3"/>
-    <g fill="#dfe2e8"><rect x="14" y="22" width="30" height="8" rx="3"/><rect x="14" y="40" width="30" height="8" rx="3"/><rect x="14" y="58" width="30" height="8" rx="3"/><rect x="14" y="76" width="30" height="8" rx="3"/></g>
-    <g fill="#dfe2e8"><rect x="74" y="22" width="90" height="8" rx="3"/><rect x="74" y="40" width="70" height="8" rx="3"/><rect x="74" y="94" width="80" height="8" rx="3"/></g>
-    <rect x="74" y="58" width="108" height="26" rx="4" fill="none" stroke="#0b4f8a" stroke-width="2.5"/>
-    <rect x="82" y="68" width="64" height="7" rx="3" fill="#0b4f8a"/>
-    <rect x="74" y="120" width="112" height="78" rx="6" fill="none" stroke="#10131a" stroke-width="2"/>
-    <g fill="#dfe2e8"><rect x="84" y="132" width="80" height="7" rx="3"/><rect x="84" y="148" width="60" height="7" rx="3"/></g>
-    <rect x="84" y="170" width="52" height="16" rx="4" fill="#c1121f"/>
-    <text x="100" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#10131a">Editor</text>
-  </g>
+    <!-- rows: name bar, type chip, price, MCP, stars -->
+    <g fill="#d5d9e2">
+      <rect x="704" y="119" width="112" height="11" rx="5"/>
+      <rect x="704" y="168" width="92" height="11" rx="5"/>
+      <rect x="704" y="217" width="120" height="11" rx="5"/>
+      <rect x="704" y="266" width="84" height="11" rx="5"/>
+      <rect x="704" y="315" width="104" height="11" rx="5"/>
+    </g>
 
-  <!-- Cloud -->
-  <g transform="translate(1040 92)">
-    <rect width="200" height="216" rx="10" fill="#ffffff" stroke="#10131a" stroke-width="3"/>
-    <path d="M58 92c-18 0-30-12-30-27s12-27 29-27c6-16 21-26 39-26 22 0 40 16 42 37 14 1 26 13 26 27 0 9-4 16-10 16" fill="none" stroke="#10131a" stroke-width="3" stroke-linecap="round"/>
-    <path d="M58 92h96" stroke="#10131a" stroke-width="3" stroke-linecap="round"/>
-    <g fill="none" stroke="#0b4f8a" stroke-width="2.5" stroke-linecap="round"><path d="M70 104v22M100 104v22M130 104v22"/></g>
-    <g fill="#ffffff" stroke="#10131a" stroke-width="2.5"><rect x="56" y="128" width="28" height="22" rx="4"/><rect x="86" y="128" width="28" height="22" rx="4"/><rect x="116" y="128" width="28" height="22" rx="4"/></g>
-    <rect x="24" y="172" width="152" height="10" rx="5" fill="#dfe2e8"/>
-    <rect x="24" y="172" width="98" height="10" rx="5" fill="#c1121f"/>
-    <text x="100" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#10131a">Cloud</text>
+    <g font-size="14">
+      <rect x="852" y="111" width="82" height="26" rx="6" fill="#fdecee"/><text x="893" y="129" text-anchor="middle" fill="#a10f1b">Terminal</text>
+      <rect x="852" y="160" width="68" height="26" rx="6" fill="#e8f0fa"/><text x="886" y="178" text-anchor="middle" fill="#0b4f8a">Editor</text>
+      <rect x="852" y="209" width="64" height="26" rx="6" fill="#eef0f4"/><text x="884" y="227" text-anchor="middle" fill="#3b4150">Cloud</text>
+      <rect x="852" y="258" width="82" height="26" rx="6" fill="#fdecee"/><text x="893" y="276" text-anchor="middle" fill="#a10f1b">Terminal</text>
+      <rect x="852" y="307" width="68" height="26" rx="6" fill="#e8f0fa"/><text x="886" y="325" text-anchor="middle" fill="#0b4f8a">Editor</text>
+    </g>
+
+    <g fill="#10131a">
+      <text x="982" y="130">Free</text>
+      <text x="982" y="179">$20/mo</text>
+      <text x="982" y="228">In plan</text>
+      <text x="982" y="277">Own key</text>
+      <text x="982" y="326">$10/mo</text>
+    </g>
+
+    <g fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1080 124l6 6 11-13"/>
+      <path d="M1080 173l6 6 11-13"/>
+      <path d="M1080 271l6 6 11-13"/>
+    </g>
+    <g stroke="#9aa1ae" stroke-width="2.5" stroke-linecap="round">
+      <path d="M1082 222h12"/>
+      <path d="M1082 320h12"/>
+    </g>
+
+    <g fill="#4a5060" text-anchor="end">
+      <text x="1196" y="130">50k</text>
+      <text x="1196" y="179">12k</text>
+      <text x="1196" y="228">—</text>
+      <text x="1196" y="277">8.4k</text>
+      <text x="1196" y="326">3.1k</text>
+    </g>
   </g>
 </svg>

@@ -38,7 +38,10 @@
     "source": "출처",
     "contribText": "{agentsFile} 또는 {toolsFile}에서 항목을 추가하거나 수정하고, 공식 출처 링크와 함께 pull request를 열어 주세요. README는 이 파일들로부터 생성되므로 직접 수정하지 마세요. {contribFile}을 참고하세요.",
     "translationNote": "이 README는 영어 README의 번역본이며, 내용은 영어판과 같습니다.",
-    "repoLink": "저장소"
+    "repoLink": "저장소",
+    "thNeed": "원하는 것",
+    "thPick": "추천",
+    "thWhere": "다른 실행 환경"
   },
   "agents": {
     "Aider": {

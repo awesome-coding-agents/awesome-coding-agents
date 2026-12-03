@@ -38,7 +38,10 @@
     "source": "出典",
     "contribText": "{agentsFile} または {toolsFile} のエントリを追加・修正し、公式情報へのリンクを付けて pull request を送ってください。README はこれらのファイルから生成されるため、直接編集しないでください。詳しくは {contribFile} を参照してください。",
     "translationNote": "この README は英語版 README の翻訳で、内容は英語版と同じです。",
-    "repoLink": "リポジトリ"
+    "repoLink": "リポジトリ",
+    "thNeed": "目的",
+    "thPick": "おすすめ",
+    "thWhere": "その他の利用環境"
   },
   "agents": {
     "Aider": {

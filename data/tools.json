@@ -109,7 +109,7 @@
         {
           "name": "awesome-agent-skills",
           "repo": "VoltAgent/awesome-agent-skills",
-          "desc": "1,000+ agent skills from official teams and the community.",
+          "desc": "Over 1,000 agent skills from official teams and the community.",
           "stars": 37755,
           "pushed": "2026-11-29",
           "archived": false
@@ -139,7 +139,7 @@
         {
           "name": "cc-safety-net",
           "repo": "kenryu42/cc-safety-net",
-          "desc": "Blocks destructive git and file-system commands before an agent runs them.",
+          "desc": "Blocks destructive Git and file-system commands before an agent runs them.",
           "stars": 2165,
           "pushed": "2026-12-03",
           "archived": false
