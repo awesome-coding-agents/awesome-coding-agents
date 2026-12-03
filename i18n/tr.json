@@ -1,0 +1,380 @@
+{
+  "ui": {
+    "language": "Türkçe",
+    "tagline": "AI kodlama agent'larının yan yana karşılaştırması: terminal agent'ları, editör agent'ları ve bulut agent'ları ile hepsinde çalışan araçlar.",
+    "factsLine": "Bilgiler her agent'ın resmi dokümantasyonundan alınmış ve {checked} tarihinde kontrol edilmiştir. Yıldız sayıları ve son güncelleme tarihleri her gün yenilenir (son: {refreshed}). MCP ✓, resmi dokümantasyonun MCP desteğini belirttiği anlamına gelir; — ise bu konuda bilgi olmadığını gösterir.",
+    "contents": "İçindekiler",
+    "quickPicks": "Hızlı seçimler",
+    "terminal": "Terminal agent'ları",
+    "editor": "Editör ve masaüstü agent'ları",
+    "cloud": "Bulut agent'ları",
+    "install": "Kurulum",
+    "toolsTitle": "Birden fazla agent'la çalışan araçlar",
+    "changesTitle": "Adı değişen, birleşen veya sonlandırılanlar",
+    "contributing": "Katkıda bulunma",
+    "license": "Lisans",
+    "qpFree": "**Ücretsiz, abonelik gerekmez:** {janus} (yalnızca ücretsiz modeller), {junie} (ücretsiz Junie Lite modeli, teklif 31 Aralık 2026'ya kadar), {antigravity} (ücretsiz plan), {zed} (kendi anahtarlarınızla ücretsiz).",
+    "qpByok": "**Açık kaynak, kendi anahtarınızla:** {opencode}, {goose}, {codewhale}, {cline}, {kilo}.",
+    "qpLocal": "**Yerel modeller:** {aider}, {goose}, {codewhale}, {cline}, {kilo}.",
+    "qpSubs": "**Zaten ödediğiniz aboneliği kullanın:** {claude} (Claude), {codex} (ChatGPT), {copilot} (Copilot), {kimi} (Kimi), {qwen} (Qwen).",
+    "qpAway": "**Siz yokken çalışmaya devam eder:** {claudeweb}, {codexcloud}, {copilotcloud}, {devin}, {jules}.",
+    "qpMany": "**Aynı anda birden fazla agent:** bkz. {manyLink}.",
+    "thAgent": "Agent",
+    "thStands": "Öne çıkan özellik",
+    "thModels": "Modeller",
+    "thMcp": "MCP",
+    "thPrice": "Fiyat",
+    "thLicense": "Lisans",
+    "thStars": "★",
+    "thUpdated": "Güncelleme",
+    "whereElse": "Her agent'ın başka nerelerde çalıştığı",
+    "installIntro": "macOS ve Linux için resmi tek satırlık kurulum komutları. Windows ve diğer seçenekler için her agent'ın dokümantasyon bağlantısını izleyin.",
+    "installShow": "Kurulum komutlarını göster",
+    "noInstall": "Web sitesinden indirin",
+    "thWas": "Önceki",
+    "thNow": "Şimdi",
+    "thWhen": "Ne zaman",
+    "thDetails": "Ayrıntılar",
+    "source": "Kaynak",
+    "contribText": "{agentsFile} veya {toolsFile} dosyasında bir girdi ekleyin ya da düzeltin ve resmi kaynağa bağlantı içeren bir pull request açın. README dosyaları bu dosyalardan üretilir; elle düzenlemeyin. Bkz. {contribFile}.",
+    "translationNote": "Bu README, İngilizce README'nin çevirisidir; içerdiği bilgiler İngilizce sürümle aynıdır.",
+    "repoLink": "repo"
+  },
+  "agents": {
+    "Aider": {
+      "note": "Kod tabanınızın tamamını haritalar ve her değişikliği otomatik olarak git'e commit'ler.",
+      "models": "Yerel modeller dahil neredeyse her LLM",
+      "price": "Ücretsiz, açık kaynak",
+      "also": "IDE izleme modu, tarayıcı"
+    },
+    "Amp": {
+      "note": "Her thread kendi bulut makinesinde (orb) çalışabilir.",
+      "models": "Birçok laboratuvarın öncü modelleri veya kendi ChatGPT ya da Claude aboneliğiniz",
+      "price": "Kendi aboneliğiniz veya anahtarınızla ücretsiz; Individual $20/ay",
+      "also": "Web, masaüstü ve mobil uygulamalar, bulut orb'ları"
+    },
+    "Antigravity CLI": {
+      "note": "Google'ın Antigravity uygulamasıyla aynı motoru kullanan terminal istemcisi (`agy`).",
+      "models": "Gemini 4 ve 3.x, Claude Sonnet 5.5 ve Opus 5.5",
+      "price": "Ücretsiz plan; Google AI planlarıyla daha fazlası",
+      "also": "Masaüstü uygulaması, IDE eklentileri, uzak agent'lar"
+    },
+    "Auggie": {
+      "note": "Augment'in context engine tabanlı terminal agent'ı; CI için print modu var.",
+      "models": "Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM",
+      "price": "Standard $20/ay; Business $100/ay",
+      "also": "GitHub Actions"
+    },
+    "Claude Code": {
+      "note": "Plugin'ler, skill'ler, subagent'lar ve hook'lar; AGENTS.md dosyasını okur.",
+      "models": "Claude; CLI ve IDE'lerde üçüncü taraf sağlayıcılar",
+      "price": "Claude aboneliği veya Anthropic Console hesabı",
+      "also": "VS Code, JetBrains, masaüstü, web, Slack"
+    },
+    "Codewhale": {
+      "note": "Hesap gerektirmeyen ve işi sub-agent'lara bölen Rust agent'ı.",
+      "models": "50 sağlayıcı rotası üzerinden 105 model ve yerel çalıştırıcılar",
+      "price": "Ücretsiz; kendi anahtarınızı veya yerel bir modeli kullanın",
+      "also": "Tarayıcı istemcisi, masaüstü uygulaması"
+    },
+    "Codex CLI": {
+      "note": "OpenAI'nin yerel agent'ı; skill'leri ve AGENTS.md'yi destekler.",
+      "models": "OpenAI, ChatGPT planı veya API anahtarıyla",
+      "price": "ChatGPT Plus, Pro, Business, Edu veya Enterprise ya da API anahtarı",
+      "also": "IDE eklentisi, masaüstü uygulaması, Codex Web"
+    },
+    "Command Code": {
+      "note": "Açık modeller için geliştirildi; tool call onarımı içerir.",
+      "models": "Anthropic, OpenAI, Google, xAI, DeepSeek, Qwen, Kimi, GLM ve diğerleri",
+      "price": "Aylık $1'dan başlar",
+      "also": "Masaüstü uygulaması, bulut sandbox'ları, IDE eklentileri"
+    },
+    "Copilot CLI": {
+      "note": "GitHub'ın terminaldeki agent'ı; AGENTS.md, CLAUDE.md ve GEMINI.md dosyalarını okur.",
+      "models": "Copilot modelleri; kendi OpenAI, Azure, Anthropic veya uyumlu endpoint'iniz",
+      "price": "Copilot aboneliği",
+      "also": "Bulut oturumları, editörler için ACP"
+    },
+    "Crush": {
+      "note": "Charm'ın LSP destekli, tek binary'lik agent'ı; tüm büyük işletim sistemlerinde çalışır.",
+      "models": "OpenAI veya Anthropic uyumlu herhangi bir API",
+      "price": "Kendi anahtarınızla",
+      "also": ""
+    },
+    "DeepSeek Harness": {
+      "note": "Arayüz dahil her şeyin bir plugin olduğu geliştirici önizlemesi.",
+      "models": "DeepSeek; diğer OpenAI uyumlu endpoint'ler",
+      "price": "Ücretsiz; DeepSeek API anahtarı",
+      "also": "Masaüstü uygulaması, web arayüzü"
+    },
+    "Droid": {
+      "note": "Factory'nin agent'ı; arka plan işleri için kalıcı bulut makineleri sunar.",
+      "models": "Birden fazla sağlayıcı",
+      "price": "Kendi modellerinizle ücretsiz; Pro $20/ay",
+      "also": "Masaüstü, web, mobil, Slack, Jira, CI"
+    },
+    "FuXi": {
+      "note": "Maliyete duyarlı yönlendirme ve sağlayıcı failover'ı olan tek Go binary'si.",
+      "models": "FuXi tarafından yönetilen modeller veya kendi anahtarlarınız",
+      "price": "Hesap gerekli",
+      "also": ""
+    },
+    "Gemini CLI": {
+      "note": "18 Haziran 2026'dan beri ücretsiz ve Google One kullanıcıları için yerini Antigravity CLI'ya bıraktı.",
+      "models": "Gemini",
+      "price": "Ücretli Google AI planları veya API anahtarı",
+      "also": "IDE entegrasyonu"
+    },
+    "goose": {
+      "note": "YAML tarifleri ve 70+ MCP eklentisi olan genel amaçlı agent.",
+      "models": "Yerel modeller dahil 85+ sağlayıcı",
+      "price": "Ücretsiz; model sağlayıcınıza ödeme yaparsınız",
+      "also": "Masaüstü uygulaması, editörler için ACP"
+    },
+    "Grok CLI": {
+      "note": "xAI tarafından yapılmamış bir topluluk projesi; skill'ler, sub-agent'lar ve hook'lar.",
+      "models": "xAI Grok API",
+      "price": "Ücretsiz; xAI API anahtarı",
+      "also": "Telegram ile uzaktan kontrol"
+    },
+    "Janus": {
+      "note": "pi üzerine kurulu; her isteği o anda çalışan en iyi ücretsiz modele yönlendirir.",
+      "models": "OpenRouter, Gemini ve Groq üzerinden ücretsiz modeller",
+      "price": "Ücretsiz",
+      "also": ""
+    },
+    "jcode": {
+      "note": "Az bellekle çok sayıda agent'ı paralel çalıştırmak için Rust harness'ı.",
+      "models": "Claude ve GPT modelleri",
+      "price": "Aylık $10'dan başlar, $40 kredi dahil",
+      "also": "Masaüstü ve iPhone betaları, bulut oturumları"
+    },
+    "Junie CLI": {
+      "note": "Her oturumun maliyetini gösterir.",
+      "models": "Ücretsiz Junie Lite, kendi anahtarınız veya JetBrains AI kredileri",
+      "price": "JetBrains hesabıyla ücretsiz (teklif 31 Aralık 2026'ya kadar)",
+      "also": "JetBrains IDE'leri, GitHub Action, GitLab CI"
+    },
+    "Kimi Code CLI": {
+      "note": "Arşivlenen Python tabanlı Kimi CLI'nın yerini alır.",
+      "models": "Kimi K3 ve K3.1",
+      "price": "Kimi üyeliği",
+      "also": "Masaüstü uygulaması, VS Code, web"
+    },
+    "Mistral Vibe": {
+      "note": "Riskli işlemlerden önce onay ister.",
+      "models": "Mistral; çevrimdışı modeller",
+      "price": "Mistral planınıza dahil, plan limitleriyle",
+      "also": "VS Code, web, masaüstü"
+    },
+    "Open Interpreter": {
+      "note": "Düşük maliyetli modeller için ayarlanmış Rust agent'ı; diğer agent'ların harness'larını taklit edebilir.",
+      "models": "Açık modeller; OpenAI uyumlu herhangi bir sağlayıcı",
+      "price": "Ücretsiz; kendi anahtarınızla",
+      "also": "Editörler için ACP"
+    },
+    "OpenCode": {
+      "note": "Plugin'ler ve özel komutlar sunan açık kaynak agent.",
+      "models": "/connect ile birçok sağlayıcı",
+      "price": "Ücretsiz; isteğe bağlı OpenCode Go $10/ay",
+      "also": "Masaüstü uygulaması, web"
+    },
+    "pi": {
+      "note": "Minimal harness; sub-agent'ları ve plan modunu bilerek içermez.",
+      "models": "OpenAI, Anthropic, Google ve diğerleri",
+      "price": "Ücretsiz; abonelik veya API anahtarı",
+      "also": "SDK, RPC modu"
+    },
+    "Qwen Code": {
+      "note": "Skill'ler, sub-agent'lar ve hook'lar.",
+      "models": "Qwen, DeepSeek, MiniMax, Z.AI, Kimi, OpenRouter, özel",
+      "price": "Qwen Plus veya Pro aboneliği ya da API anahtarı",
+      "also": "VS Code (beta), Zed, JetBrains"
+    },
+    "Warp": {
+      "note": "Agent CLI'ı ile yerel ve bulut sub-agent'ları.",
+      "models": "OpenAI, Anthropic, Google, xAI, açık modeller; kendi anahtarlarınız",
+      "price": "Kendi anahtarınızla ücretsiz plan; ücretli planlar",
+      "also": "Warp terminali, bulut agent'ları"
+    },
+    "Cline": {
+      "note": "Her işlem sizin onayınızı gerektirir.",
+      "models": "Claude, GPT, Gemini, yerel, OpenAI uyumlu herhangi bir model",
+      "price": "Ücretsiz; inference için ödeme yapın veya kendi anahtarınızı kullanın; ClinePass $9.99/ay",
+      "also": "VS Code, JetBrains, CLI, masaüstü"
+    },
+    "Devin Desktop (formerly Windsurf)": {
+      "note": "Yerel ve bulut agent'ları için komuta merkezi.",
+      "models": "Öncü modelleri bir arada kullanır",
+      "price": "Ücretsiz; Pro $20/ay",
+      "also": "JetBrains, CLI, Devin Cloud"
+    },
+    "Grok Build (formerly Cursor)": {
+      "note": "Cursor'ın SpaceX'e katılmasından sonra yeniden adlandırılan Cursor agent'ı.",
+      "models": "OpenAI, Anthropic, Gemini, SpaceXAI ve Cursor modelleri",
+      "price": "Kredi tabanlı planlar",
+      "also": "Terminal (`grok`), bulut agent'ları, mobil"
+    },
+    "Kilo Code": {
+      "note": "CLI'ı, OpenCode'un bir fork'udur.",
+      "models": "500+ model, kendi anahtarlarınız, yerel modeller",
+      "price": "Ek ücret olmadan sağlayıcı fiyatları",
+      "also": "VS Code, JetBrains, CLI, masaüstü, bulut"
+    },
+    "Kiro": {
+      "note": "Spec odaklı: spec'ler, steering ve hook'lar tek bir .kiro/ klasöründe.",
+      "models": "Claude, GPT, DeepSeek, Qwen veya Auto",
+      "price": "Ücretsiz, 50 kredi; Pro $20/ay",
+      "also": "VS Code, CLI, web, mobil"
+    },
+    "Zed": {
+      "note": "Birden fazla agent thread'ini paralel çalıştıran native editör.",
+      "models": "Zed tarafından barındırılan, kendi anahtarlarınız, abonelikler, yerel",
+      "price": "Kendi anahtarlarınızla ücretsiz; Pro $10/ay",
+      "also": "Harici agent'ları ACP üzerinden çalıştırır"
+    },
+    "Zoo Code": {
+      "note": "Roo Code'un topluluk tarafından sürdürülen devamı; Code, Architect, Ask ve Debug modları var.",
+      "models": "Claude, GPT, Gemini, Kimi, GLM, Grok, MiniMax ve diğerleri",
+      "price": "Belirtilmemiş",
+      "also": "VS Code"
+    },
+    "Devin": {
+      "note": "Her oturum kendi VM'inde çalışır ve dizüstü bilgisayarınız kapalıyken de devam eder.",
+      "models": "Öncü modelleri bir arada kullanır",
+      "price": "Pro'dan itibaren dahil, $20/ay",
+      "also": "Slack, Teams, Linear, Jira"
+    },
+    "Jules": {
+      "note": "Repo'nuzu bir bulut VM'ine klonlayan asenkron agent.",
+      "models": "Gemini",
+      "price": "Ücretsiz katman, günde 15 görev; Pro ve Ultra",
+      "also": "GitHub issue etiketi"
+    },
+    "OpenHands": {
+      "note": "Agent'ları yerel, Docker, VM veya bulut altyapısında çalıştırır.",
+      "models": "Herhangi bir LLM; ACP agent'larını da çalıştırabilir",
+      "price": "Ücretsiz ve açık kaynak; ücretsiz barındırılan katman",
+      "also": "Self-hosted Agent Canvas, SDK"
+    },
+    "Claude Code on the web": {
+      "note": "Bulut VM'lerinde çalışmaya devam eden ve pull request açabilen Claude Code oturumları.",
+      "models": "Claude",
+      "price": "Pro, Max, Ultra, Team veya Enterprise planı; VM için ek ücret yok",
+      "also": "Tarayıcı, Claude mobil uygulaması, masaüstü, `claude --cloud`"
+    },
+    "Codex cloud": {
+      "note": "Codex görevlerini bulut çalışma alanlarında çalıştırır ve pull request'leri inceler.",
+      "models": "OpenAI",
+      "price": "ChatGPT Plus, Pro ve Business'a dahil",
+      "also": "ChatGPT web ve masaüstü, mobil, CLI, GitHub"
+    },
+    "Copilot cloud agent": {
+      "note": "Repo'yu inceler, değişiklikleri bulut ortamında yapar ve pull request açar.",
+      "models": "Plana göre Copilot modelleri",
+      "price": "Ücretli Copilot planı",
+      "also": "github.com, GitHub Mobile, VS Code, Copilot CLI"
+    },
+    "Grok Build cloud agents": {
+      "note": "Eski Cursor ekibinden bulut agent'ları ve otomasyonlar.",
+      "models": "Grok ve Composer; üçüncü taraf modeller API fiyatından",
+      "price": "Premium plan ve üzeri",
+      "also": "Masaüstü uygulaması, GitHub, GitLab, Slack, Linear"
+    },
+    "Kilo Cloud Agents": {
+      "note": "İzole bir Linux container'ında çalışır; sizin yerinize commit ve push yapabilir.",
+      "models": "500+ model",
+      "price": "Hesaplama saatlik $0.60'tan başlar, model kullanımı ayrıca",
+      "also": "Web, `kilo cloud`, webhook'lar, zamanlamalar"
+    }
+  },
+  "tools": {
+    "cc-switch": "Claude Code, Codex, OpenCode, DeepSeek Harness ve diğerlerini tek yerden yönetmek için masaüstü uygulaması.",
+    "Orca": "Bir agent filosunu (Claude Code, Codex, Grok ve diğerleri) kendi aboneliklerinizle çalıştırır.",
+    "Agent of Empires": "Birden fazla Claude Code ve OpenCode agent'ını bir TUI'den veya web'den (mobil dahil) yönetin.",
+    "Vibe Kanban": "Görevleri Claude Code, Codex veya diğer agent'lara devreden Kanban panosu.",
+    "Zeron": "Claude Code, Codex, Cursor, Devin ve diğer agent'lar için native kontrol düzlemi.",
+    "claude_codex_bridge": "Codex, Claude, Gemini, Kimi, Qwen, Copilot, pi ve OpenCode'u bir arada kullanmak için tek, görünür bir çalışma alanı.",
+    "Agentrove": "Claude Code, Codex, Copilot, Cursor, Grok ve OpenCode çalıştırmak için self-hosted çalışma alanı.",
+    "claude-mem": "Agent'ın yaptıklarını kaydedip sıkıştırarak her agent için oturumlar arasında bağlamı korur.",
+    "codegraph": "Claude Code, Codex, Gemini, Cursor ve OpenCode için senkron kalan, önceden indekslenmiş kod bilgi grafiği.",
+    "planning-with-files": "Çökmelere ve uzun süren görevlere dayanıklı, dosya tabanlı planlar.",
+    "wshobson/agents": "Claude Code, Codex, Cursor, OpenCode, Antigravity ve Copilot için plugin'ler, agent'lar, skill'ler ve komutlar.",
+    "awesome-agent-skills": "Resmi ekiplerden ve topluluktan 1.000+ agent skill'i.",
+    "ECC": "Agent harness'ları için skill, bellek ve güvenlik eklentileri.",
+    "agents-cli": "Google'dan, herhangi bir kodlama agent'ına AI agent'ları geliştirmeyi ve deploy etmeyi öğreten CLI ve skill'ler.",
+    "cc-safety-net": "Yıkıcı git ve dosya sistemi komutlarını agent çalıştırmadan önce engeller.",
+    "AGENTS.md": "Herhangi bir kodlama agent'ına repo'nuzda nasıl çalışacağını anlatan düz markdown dosyası.",
+    "Model Context Protocol": "Agent'ları araçlara ve verilere bağlamanın standart yolu; referans sunucular.",
+    "Agent Client Protocol": "Zed ve JetBrains gibi editörlerin uyumlu herhangi bir agent'ı çalıştırmasını sağlar."
+  },
+  "groups": {
+    "Run several agents side by side": "Birden fazla agent'ı yan yana çalıştırın",
+    "Memory and codebase context": "Bellek ve kod tabanı bağlamı",
+    "Skills, subagents and plugins": "Skill'ler, subagent'lar ve plugin'ler",
+    "Safety": "Güvenlik",
+    "Standards": "Standartlar"
+  },
+  "changes": {
+    "Cursor": {
+      "was": "Cursor",
+      "now": "Grok Build",
+      "when": "2026",
+      "detail": "cursor.com'da \"Cursor is now Grok Build\" yazıyor ve Cursor'ın SpaceX'in bir parçası olduğu belirtiliyor."
+    },
+    "Windsurf": {
+      "was": "Windsurf",
+      "now": "Devin Desktop",
+      "when": "2026",
+      "detail": "windsurf.com, Devin Desktop'a yönlendiriyor; planlar ve fiyatlar aynı kaldı."
+    },
+    "Continue": {
+      "was": "Continue",
+      "now": "Cursor'a katıldı",
+      "when": "2026",
+      "detail": "Repo salt okunur ve artık bakımı yapılmıyor."
+    },
+    "Roo Code": {
+      "was": "Roo Code",
+      "now": "Kapatıldı",
+      "when": "15 Mayıs 2026",
+      "detail": "README, projeyi sürdüren Zoo Code'a ve Cline'a yönlendiriyor."
+    },
+    "Gemini CLI (unpaid and Google One users)": {
+      "was": "Gemini CLI (ücretsiz ve Google One kullanıcıları)",
+      "now": "Antigravity CLI",
+      "when": "18 Haziran 2026",
+      "detail": "Ücretli katmanlar ve API anahtarları Gemini CLI ile çalışmaya devam ediyor."
+    },
+    "Kimi CLI (Python)": {
+      "was": "Kimi CLI (Python)",
+      "now": "Kimi Code CLI",
+      "when": "2026",
+      "detail": "Python sürümü arşivlendi."
+    },
+    "OpenHands CLI": {
+      "was": "OpenHands CLI",
+      "now": "Agent Canvas ve SDK",
+      "when": "2026",
+      "detail": "Dokümantasyona göre CLI artık aktif olarak geliştirilmiyor."
+    },
+    "DeepSeek-Reasonix": {
+      "was": "DeepSeek-Reasonix",
+      "now": "Arşivlendi",
+      "when": "2026",
+      "detail": "Repo arşivlendi."
+    },
+    "Plandex": {
+      "was": "Plandex",
+      "now": "Güncelleme yok",
+      "when": "Ekim 2025'ten beri",
+      "detail": "Son commit Ekim 2025."
+    },
+    "Amazon Q Developer IDE plugins": {
+      "was": "Amazon Q Developer IDE eklentileri",
+      "now": "Kiro (AWS'nin önerisi)",
+      "when": "Destek 30 Nisan 2027'de sona eriyor",
+      "detail": "AWS, IDE eklentisi kullanıcılarını Kiro'ya yönlendiriyor."
+    }
+  }
+}

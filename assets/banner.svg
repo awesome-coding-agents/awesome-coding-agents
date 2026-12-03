@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Awesome Coding Agents</title>
+  <desc id="d">Terminal, editor and cloud coding agents, compared side by side.</desc>
+  <rect width="1280" height="400" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1279" height="399" rx="16" fill="none" stroke="#dfe2e8"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#10131a">
+    <text x="64" y="150" font-size="64" font-weight="700" letter-spacing="-1.5">Awesome</text>
+    <text x="64" y="222" font-size="64" font-weight="700" letter-spacing="-1.5">Coding Agents</text>
+    <text x="66" y="276" font-size="24" fill="#555b68">Terminal, editor and cloud agents,</text>
+    <text x="66" y="308" font-size="24" fill="#555b68">compared side by side.</text>
+  </g>
+
+  <!-- Terminal -->
+  <g transform="translate(560 92)">
+    <rect width="200" height="216" rx="10" fill="#ffffff" stroke="#10131a" stroke-width="3"/>
+    <path d="M0 34h200" stroke="#10131a" stroke-width="3"/>
+    <g fill="#dfe2e8"><circle cx="20" cy="17" r="5"/><circle cx="38" cy="17" r="5"/><circle cx="56" cy="17" r="5"/></g>
+    <path d="M22 66l14 10-14 10" fill="none" stroke="#c1121f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="46" y="70" width="84" height="10" rx="3" fill="#10131a"/>
+    <g fill="#dfe2e8"><rect x="22" y="104" width="150" height="9" rx="3"/><rect x="22" y="124" width="120" height="9" rx="3"/><rect x="22" y="144" width="138" height="9" rx="3"/></g>
+    <rect x="22" y="170" width="12" height="20" fill="#c1121f"/>
+    <text x="100" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#10131a">Terminal</text>
+  </g>
+
+  <!-- Editor -->
+  <g transform="translate(800 92)">
+    <rect width="200" height="216" rx="10" fill="#ffffff" stroke="#10131a" stroke-width="3"/>
+    <path d="M58 0v216" stroke="#10131a" stroke-width="3"/>
+    <g fill="#dfe2e8"><rect x="14" y="22" width="30" height="8" rx="3"/><rect x="14" y="40" width="30" height="8" rx="3"/><rect x="14" y="58" width="30" height="8" rx="3"/><rect x="14" y="76" width="30" height="8" rx="3"/></g>
+    <g fill="#dfe2e8"><rect x="74" y="22" width="90" height="8" rx="3"/><rect x="74" y="40" width="70" height="8" rx="3"/><rect x="74" y="94" width="80" height="8" rx="3"/></g>
+    <rect x="74" y="58" width="108" height="26" rx="4" fill="none" stroke="#0b4f8a" stroke-width="2.5"/>
+    <rect x="82" y="68" width="64" height="7" rx="3" fill="#0b4f8a"/>
+    <rect x="74" y="120" width="112" height="78" rx="6" fill="none" stroke="#10131a" stroke-width="2"/>
+    <g fill="#dfe2e8"><rect x="84" y="132" width="80" height="7" rx="3"/><rect x="84" y="148" width="60" height="7" rx="3"/></g>
+    <rect x="84" y="170" width="52" height="16" rx="4" fill="#c1121f"/>
+    <text x="100" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#10131a">Editor</text>
+  </g>
+
+  <!-- Cloud -->
+  <g transform="translate(1040 92)">
+    <rect width="200" height="216" rx="10" fill="#ffffff" stroke="#10131a" stroke-width="3"/>
+    <path d="M58 92c-18 0-30-12-30-27s12-27 29-27c6-16 21-26 39-26 22 0 40 16 42 37 14 1 26 13 26 27 0 9-4 16-10 16" fill="none" stroke="#10131a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M58 92h96" stroke="#10131a" stroke-width="3" stroke-linecap="round"/>
+    <g fill="none" stroke="#0b4f8a" stroke-width="2.5" stroke-linecap="round"><path d="M70 104v22M100 104v22M130 104v22"/></g>
+    <g fill="#ffffff" stroke="#10131a" stroke-width="2.5"><rect x="56" y="128" width="28" height="22" rx="4"/><rect x="86" y="128" width="28" height="22" rx="4"/><rect x="116" y="128" width="28" height="22" rx="4"/></g>
+    <rect x="24" y="172" width="152" height="10" rx="5" fill="#dfe2e8"/>
+    <rect x="24" y="172" width="98" height="10" rx="5" fill="#c1121f"/>
+    <text x="100" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#10131a">Cloud</text>
+  </g>
+</svg>

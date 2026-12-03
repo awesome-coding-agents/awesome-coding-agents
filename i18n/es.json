@@ -1,0 +1,380 @@
+{
+  "ui": {
+    "language": "Español",
+    "tagline": "Agentes de programación con IA comparados lado a lado: agentes de terminal, de editor y en la nube, además de las herramientas que funcionan con todos ellos.",
+    "factsLine": "Los datos provienen de la documentación oficial de cada agente y se verificaron el {checked}. Las estrellas y las fechas de última actualización se refrescan a diario (última vez: {refreshed}). MCP ✓ significa que la documentación oficial describe soporte para MCP; — significa que no lo menciona.",
+    "contents": "Contenido",
+    "quickPicks": "Opciones rápidas",
+    "terminal": "Agentes de terminal",
+    "editor": "Agentes de editor y de escritorio",
+    "cloud": "Agentes en la nube",
+    "install": "Instalación",
+    "toolsTitle": "Herramientas que funcionan con varios agentes",
+    "changesTitle": "Renombrados, fusionados o discontinuados",
+    "contributing": "Contribuir",
+    "license": "Licencia",
+    "qpFree": "**Gratis, sin suscripción:** {janus} (solo modelos gratuitos), {junie} (modelo gratuito Junie Lite, oferta hasta el 31 de diciembre de 2026), {antigravity} (plan gratuito), {zed} (gratis con tus propias claves).",
+    "qpByok": "**Código abierto, con tu propia clave:** {opencode}, {goose}, {codewhale}, {cline}, {kilo}.",
+    "qpLocal": "**Modelos locales:** {aider}, {goose}, {codewhale}, {cline}, {kilo}.",
+    "qpSubs": "**Usa la suscripción que ya pagas:** {claude} (Claude), {codex} (ChatGPT), {copilot} (Copilot), {kimi} (Kimi), {qwen} (Qwen).",
+    "qpAway": "**Sigue trabajando mientras no estás:** {claudeweb}, {codexcloud}, {copilotcloud}, {devin}, {jules}.",
+    "qpMany": "**Varios agentes a la vez:** consulta {manyLink}.",
+    "thAgent": "Agente",
+    "thStands": "Qué lo distingue",
+    "thModels": "Modelos",
+    "thMcp": "MCP",
+    "thPrice": "Precio",
+    "thLicense": "Licencia",
+    "thStars": "★",
+    "thUpdated": "Actualizado",
+    "whereElse": "Dónde más funciona cada agente",
+    "installIntro": "Instalaciones oficiales de una línea para macOS y Linux. Para Windows y otras opciones, sigue el enlace a la documentación de cada agente.",
+    "installShow": "Mostrar comandos de instalación",
+    "noInstall": "Descargar desde el sitio web",
+    "thWas": "Antes",
+    "thNow": "Ahora",
+    "thWhen": "Cuándo",
+    "thDetails": "Detalles",
+    "source": "Fuente",
+    "contribText": "Agrega o corrige una entrada en {agentsFile} o {toolsFile} y abre un pull request con un enlace a la fuente oficial. Los README se generan a partir de esos archivos; no los edites a mano. Consulta {contribFile}.",
+    "translationNote": "Este README es una traducción del README en inglés; los datos son los mismos que en la versión en inglés.",
+    "repoLink": "repositorio"
+  },
+  "agents": {
+    "Aider": {
+      "note": "Mapea todo tu código y hace commit automático de cada cambio en git.",
+      "models": "Casi cualquier LLM, incluidos modelos locales",
+      "price": "Gratis, código abierto",
+      "also": "Modo watch para IDE, navegador"
+    },
+    "Amp": {
+      "note": "Cada hilo puede ejecutarse en su propia máquina en la nube (orb).",
+      "models": "Modelos de frontera de varios laboratorios, o tu propia suscripción de ChatGPT o Claude",
+      "price": "Gratis con tu propia suscripción o clave; Individual $20/mes",
+      "also": "Apps web, de escritorio y móviles, orbs en la nube"
+    },
+    "Antigravity CLI": {
+      "note": "Cliente de terminal de Google (`agy`) sobre el mismo motor que la app Antigravity.",
+      "models": "Gemini 4 y 3.x, Claude Sonnet 5.5 y Opus 5.5",
+      "price": "Plan gratuito; más con los planes de Google AI",
+      "also": "App de escritorio, extensiones para IDE, agentes remotos"
+    },
+    "Auggie": {
+      "note": "El agente con motor de contexto de Augment en la terminal, con modo print para CI.",
+      "models": "Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM",
+      "price": "Standard $20/mes; Business $100/mes",
+      "also": "GitHub Actions"
+    },
+    "Claude Code": {
+      "note": "Plugins, skills, subagentes y hooks; lee AGENTS.md.",
+      "models": "Claude; proveedores de terceros en la CLI y los IDE",
+      "price": "Suscripción de Claude o cuenta de Anthropic Console",
+      "also": "VS Code, JetBrains, escritorio, web, Slack"
+    },
+    "Codewhale": {
+      "note": "Agente en Rust que no requiere cuenta y reparte el trabajo entre subagentes.",
+      "models": "105 modelos a través de 50 rutas de proveedores, además de ejecutores locales",
+      "price": "Gratis; usa tu clave o un modelo local",
+      "also": "Cliente de navegador, app de escritorio"
+    },
+    "Codex CLI": {
+      "note": "Agente local de OpenAI; soporta skills y AGENTS.md.",
+      "models": "OpenAI, con un plan de ChatGPT o clave de API",
+      "price": "ChatGPT Plus, Pro, Business, Edu o Enterprise, o clave de API",
+      "also": "Extensión para IDE, app de escritorio, Codex Web"
+    },
+    "Command Code": {
+      "note": "Diseñado para modelos abiertos, con reparación de llamadas a herramientas.",
+      "models": "Anthropic, OpenAI, Google, xAI, DeepSeek, Qwen, Kimi, GLM y más",
+      "price": "Desde $1/mes",
+      "also": "App de escritorio, sandboxes en la nube, extensiones para IDE"
+    },
+    "Copilot CLI": {
+      "note": "El agente de GitHub en la terminal; lee AGENTS.md, CLAUDE.md y GEMINI.md.",
+      "models": "Modelos de Copilot; tu propio endpoint de OpenAI, Azure, Anthropic o compatible",
+      "price": "Suscripción de Copilot",
+      "also": "Sesiones en la nube, ACP para editores"
+    },
+    "Crush": {
+      "note": "Agente de Charm en un solo binario, con soporte para LSP, en todos los sistemas operativos principales.",
+      "models": "Cualquier API compatible con OpenAI o Anthropic",
+      "price": "Con tu propia clave",
+      "also": ""
+    },
+    "DeepSeek Harness": {
+      "note": "Vista previa para desarrolladores donde todo, incluida la interfaz, es un plugin.",
+      "models": "DeepSeek; otros endpoints compatibles con OpenAI",
+      "price": "Gratis; clave de API de DeepSeek",
+      "also": "App de escritorio, interfaz web"
+    },
+    "Droid": {
+      "note": "El agente de Factory, con máquinas persistentes en la nube para trabajo en segundo plano.",
+      "models": "Varios proveedores",
+      "price": "Gratis con tus propios modelos; Pro $20/mes",
+      "also": "Escritorio, web, móvil, Slack, Jira, CI"
+    },
+    "FuXi": {
+      "note": "Un solo binario en Go con enrutamiento según el costo y conmutación por error entre proveedores.",
+      "models": "Modelos gestionados por FuXi o tus propias claves",
+      "price": "Requiere cuenta",
+      "also": ""
+    },
+    "Gemini CLI": {
+      "note": "Reemplazado por Antigravity CLI para usuarios sin pago y de Google One desde el 18 de junio de 2026.",
+      "models": "Gemini",
+      "price": "Planes de pago de Google AI o clave de API",
+      "also": "Integración con IDE"
+    },
+    "goose": {
+      "note": "Agente de propósito general con recetas en YAML y más de 70 extensiones MCP.",
+      "models": "Más de 85 proveedores, incluidos modelos locales",
+      "price": "Gratis; pagas a tu proveedor de modelos",
+      "also": "App de escritorio, ACP para editores"
+    },
+    "Grok CLI": {
+      "note": "Proyecto de la comunidad, no creado por xAI; skills, subagentes y hooks.",
+      "models": "API de xAI Grok",
+      "price": "Gratis; clave de API de xAI",
+      "also": "Control remoto por Telegram"
+    },
+    "Janus": {
+      "note": "Basado en pi; envía cada solicitud al mejor modelo gratuito disponible en ese momento.",
+      "models": "Modelos gratuitos a través de OpenRouter, Gemini y Groq",
+      "price": "Gratis",
+      "also": ""
+    },
+    "jcode": {
+      "note": "Harness en Rust para ejecutar muchos agentes en paralelo con poca memoria.",
+      "models": "Modelos Claude y GPT",
+      "price": "Desde $10/mes, incluye $40 de crédito",
+      "also": "Betas de escritorio y iPhone, sesiones en la nube"
+    },
+    "Junie CLI": {
+      "note": "Muestra el costo de cada sesión.",
+      "models": "Junie Lite gratuito, tu propia clave o créditos de JetBrains AI",
+      "price": "Gratis con una cuenta de JetBrains (oferta hasta el 31 de diciembre de 2026)",
+      "also": "IDE de JetBrains, GitHub Action, GitLab CI"
+    },
+    "Kimi Code CLI": {
+      "note": "Reemplaza a la Kimi CLI en Python, ya archivada.",
+      "models": "Kimi K3 y K3.1",
+      "price": "Membresía de Kimi",
+      "also": "App de escritorio, VS Code, web"
+    },
+    "Mistral Vibe": {
+      "note": "Pide confirmación antes de acciones riesgosas.",
+      "models": "Mistral; modelos sin conexión",
+      "price": "Incluido en tu plan de Mistral, con los límites del plan",
+      "also": "VS Code, web, escritorio"
+    },
+    "Open Interpreter": {
+      "note": "Agente en Rust ajustado para modelos de bajo costo; puede emular los harnesses de otros agentes.",
+      "models": "Modelos abiertos; cualquier proveedor compatible con OpenAI",
+      "price": "Gratis; con tu clave",
+      "also": "ACP para editores"
+    },
+    "OpenCode": {
+      "note": "Agente de código abierto con plugins y comandos personalizados.",
+      "models": "Muchos proveedores a través de /connect",
+      "price": "Gratis; OpenCode Go opcional $10/mes",
+      "also": "App de escritorio, web"
+    },
+    "pi": {
+      "note": "Harness mínimo; deja fuera a propósito los subagentes y el modo de planificación.",
+      "models": "OpenAI, Anthropic, Google y más",
+      "price": "Gratis; suscripción o clave de API",
+      "also": "SDK, modo RPC"
+    },
+    "Qwen Code": {
+      "note": "Skills, subagentes y hooks.",
+      "models": "Qwen, DeepSeek, MiniMax, Z.AI, Kimi, OpenRouter, personalizados",
+      "price": "Suscripción Qwen Plus o Pro, o clave de API",
+      "also": "VS Code (beta), Zed, JetBrains"
+    },
+    "Warp": {
+      "note": "CLI de agente más subagentes locales y en la nube.",
+      "models": "OpenAI, Anthropic, Google, xAI, modelos abiertos; tus propias claves",
+      "price": "Plan gratuito con tu propia clave; planes de pago",
+      "also": "Terminal Warp, agentes en la nube"
+    },
+    "Cline": {
+      "note": "Cada acción requiere tu aprobación.",
+      "models": "Claude, GPT, Gemini, locales, cualquiera compatible con OpenAI",
+      "price": "Gratis; paga la inferencia o usa tu clave; ClinePass $9.99/mes",
+      "also": "VS Code, JetBrains, CLI, escritorio"
+    },
+    "Devin Desktop (formerly Windsurf)": {
+      "note": "Centro de control para agentes locales y en la nube.",
+      "models": "Combina modelos de frontera",
+      "price": "Gratis; Pro $20/mes",
+      "also": "JetBrains, CLI, Devin Cloud"
+    },
+    "Grok Build (formerly Cursor)": {
+      "note": "El agente de Cursor, renombrado después de que Cursor pasara a formar parte de SpaceX.",
+      "models": "Modelos de OpenAI, Anthropic, Gemini, SpaceXAI y Cursor",
+      "price": "Planes basados en créditos",
+      "also": "Terminal (`grok`), agentes en la nube, móvil"
+    },
+    "Kilo Code": {
+      "note": "Su CLI es un fork de OpenCode.",
+      "models": "Más de 500 modelos, tus propias claves, modelos locales",
+      "price": "Tarifas del proveedor sin recargo",
+      "also": "VS Code, JetBrains, CLI, escritorio, nube"
+    },
+    "Kiro": {
+      "note": "Basado en especificaciones: specs, steering y hooks en una sola carpeta .kiro/.",
+      "models": "Claude, GPT, DeepSeek, Qwen o Auto",
+      "price": "Gratis, 50 créditos; Pro $20/mes",
+      "also": "VS Code, CLI, web, móvil"
+    },
+    "Zed": {
+      "note": "Editor nativo que ejecuta varios hilos de agente en paralelo.",
+      "models": "Alojados por Zed, tus propias claves, suscripciones, locales",
+      "price": "Gratis con tus propias claves; Pro $10/mes",
+      "also": "Ejecuta agentes externos mediante ACP"
+    },
+    "Zoo Code": {
+      "note": "Continuación comunitaria de Roo Code, con modos Code, Architect, Ask y Debug.",
+      "models": "Claude, GPT, Gemini, Kimi, GLM, Grok, MiniMax y más",
+      "price": "No indicado",
+      "also": "VS Code"
+    },
+    "Devin": {
+      "note": "Cada sesión se ejecuta en su propia VM y sigue funcionando con tu laptop cerrada.",
+      "models": "Combina modelos de frontera",
+      "price": "Incluido desde Pro, $20/mes",
+      "also": "Slack, Teams, Linear, Jira"
+    },
+    "Jules": {
+      "note": "Agente asíncrono que clona tu repositorio en una VM en la nube.",
+      "models": "Gemini",
+      "price": "Nivel gratuito, 15 tareas al día; Pro y Ultra",
+      "also": "Etiqueta en issues de GitHub"
+    },
+    "OpenHands": {
+      "note": "Ejecuta agentes en backends locales, Docker, VM o en la nube.",
+      "models": "Cualquier LLM; también puede ejecutar agentes ACP",
+      "price": "Gratis y de código abierto; nivel alojado gratuito",
+      "also": "Agent Canvas autoalojado, SDK"
+    },
+    "Claude Code on the web": {
+      "note": "Sesiones de Claude Code en VMs en la nube que siguen ejecutándose y pueden abrir pull requests.",
+      "models": "Claude",
+      "price": "Plan Pro, Max, Ultra, Team o Enterprise; sin cargo extra por la VM",
+      "also": "Navegador, app móvil de Claude, escritorio, `claude --cloud`"
+    },
+    "Codex cloud": {
+      "note": "Ejecuta tareas de Codex en espacios de trabajo en la nube y revisa pull requests.",
+      "models": "OpenAI",
+      "price": "Incluido en ChatGPT Plus, Pro y Business",
+      "also": "ChatGPT web y escritorio, móvil, CLI, GitHub"
+    },
+    "Copilot cloud agent": {
+      "note": "Investiga el repositorio, hace cambios en un entorno en la nube y abre pull requests.",
+      "models": "Modelos de Copilot, según el plan",
+      "price": "Plan de pago de Copilot",
+      "also": "github.com, GitHub Mobile, VS Code, Copilot CLI"
+    },
+    "Grok Build cloud agents": {
+      "note": "Agentes en la nube y automatizaciones del antiguo equipo de Cursor.",
+      "models": "Grok y Composer; modelos de terceros a precio de API",
+      "price": "Plan Premium o superior",
+      "also": "App de escritorio, GitHub, GitLab, Slack, Linear"
+    },
+    "Kilo Cloud Agents": {
+      "note": "Se ejecuta en un contenedor Linux aislado y puede hacer commit y push por ti.",
+      "models": "Más de 500 modelos",
+      "price": "Cómputo desde $0.60/hora más el uso de modelos",
+      "also": "Web, `kilo cloud`, webhooks, programaciones"
+    }
+  },
+  "tools": {
+    "cc-switch": "App de escritorio para gestionar Claude Code, Codex, OpenCode, DeepSeek Harness y más desde un solo lugar.",
+    "Orca": "Ejecuta una flota de agentes (Claude Code, Codex, Grok y otros) con tus propias suscripciones.",
+    "Agent of Empires": "Gestiona varios agentes de Claude Code y OpenCode desde una TUI o la web, también en el móvil.",
+    "Vibe Kanban": "Tablero kanban que asigna tareas a Claude Code, Codex u otros agentes.",
+    "Zeron": "Plano de control nativo para Claude Code, Codex, Cursor, Devin y otros agentes.",
+    "claude_codex_bridge": "Un espacio de trabajo visible para combinar Codex, Claude, Gemini, Kimi, Qwen, Copilot, pi y OpenCode.",
+    "Agentrove": "Espacio de trabajo autoalojado para ejecutar Claude Code, Codex, Copilot, Cursor, Grok y OpenCode.",
+    "claude-mem": "Mantiene el contexto entre sesiones para cualquier agente, capturando y comprimiendo lo que hizo.",
+    "codegraph": "Grafo de conocimiento del código preindexado que se mantiene sincronizado, para Claude Code, Codex, Gemini, Cursor y OpenCode.",
+    "planning-with-files": "Planes basados en archivos que sobreviven a fallos y a tareas de larga duración.",
+    "wshobson/agents": "Plugins, agentes, skills y comandos para Claude Code, Codex, Cursor, OpenCode, Antigravity y Copilot.",
+    "awesome-agent-skills": "Más de 1,000 skills para agentes de equipos oficiales y de la comunidad.",
+    "ECC": "Complementos de skills, memoria y seguridad para harnesses de agentes.",
+    "agents-cli": "CLI y skills de Google que enseñan a cualquier agente de programación a construir y desplegar agentes de IA.",
+    "cc-safety-net": "Bloquea comandos destructivos de git y del sistema de archivos antes de que un agente los ejecute.",
+    "AGENTS.md": "Archivo markdown simple que le indica a cualquier agente de programación cómo trabajar en tu repositorio.",
+    "Model Context Protocol": "Forma estándar de conectar agentes con herramientas y datos; servidores de referencia.",
+    "Agent Client Protocol": "Permite que editores como Zed y JetBrains ejecuten cualquier agente compatible."
+  },
+  "groups": {
+    "Run several agents side by side": "Ejecutar varios agentes lado a lado",
+    "Memory and codebase context": "Memoria y contexto del código",
+    "Skills, subagents and plugins": "Skills, subagentes y plugins",
+    "Safety": "Seguridad",
+    "Standards": "Estándares"
+  },
+  "changes": {
+    "Cursor": {
+      "was": "Cursor",
+      "now": "Grok Build",
+      "when": "2026",
+      "detail": "cursor.com dice \"Cursor is now Grok Build\" y que Cursor forma parte de SpaceX."
+    },
+    "Windsurf": {
+      "was": "Windsurf",
+      "now": "Devin Desktop",
+      "when": "2026",
+      "detail": "windsurf.com redirige a Devin Desktop; los planes y precios no cambiaron."
+    },
+    "Continue": {
+      "was": "Continue",
+      "now": "Se unió a Cursor",
+      "when": "2026",
+      "detail": "El repositorio es de solo lectura y ya no se mantiene."
+    },
+    "Roo Code": {
+      "was": "Roo Code",
+      "now": "Cerrado",
+      "when": "15 de mayo de 2026",
+      "detail": "El README remite a Zoo Code, que continúa el proyecto, y a Cline."
+    },
+    "Gemini CLI (unpaid and Google One users)": {
+      "was": "Gemini CLI (usuarios sin pago y de Google One)",
+      "now": "Antigravity CLI",
+      "when": "18 de junio de 2026",
+      "detail": "Los niveles de pago y las claves de API siguen funcionando con Gemini CLI."
+    },
+    "Kimi CLI (Python)": {
+      "was": "Kimi CLI (Python)",
+      "now": "Kimi Code CLI",
+      "when": "2026",
+      "detail": "La versión en Python está archivada."
+    },
+    "OpenHands CLI": {
+      "was": "OpenHands CLI",
+      "now": "Agent Canvas y SDK",
+      "when": "2026",
+      "detail": "La documentación indica que la CLI ya no se mantiene activamente."
+    },
+    "DeepSeek-Reasonix": {
+      "was": "DeepSeek-Reasonix",
+      "now": "Archivado",
+      "when": "2026",
+      "detail": "Repositorio archivado."
+    },
+    "Plandex": {
+      "was": "Plandex",
+      "now": "Sin actualizaciones",
+      "when": "desde oct. 2025",
+      "detail": "Último commit en octubre de 2025."
+    },
+    "Amazon Q Developer IDE plugins": {
+      "was": "Plugins de Amazon Q Developer para IDE",
+      "now": "Kiro (sugerido por AWS)",
+      "when": "El soporte termina el 30 de abril de 2027",
+      "detail": "AWS recomienda Kiro a los usuarios de los plugins para IDE."
+    }
+  }
+}

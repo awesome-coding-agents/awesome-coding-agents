@@ -1,0 +1,380 @@
+{
+  "ui": {
+    "language": "简体中文",
+    "tagline": "AI 编程智能体横向对比：终端智能体、编辑器智能体和云端智能体，以及可跨智能体使用的工具。",
+    "factsLine": "信息来自各智能体的官方文档，核对日期为 {checked}。Star 数和最近更新日期每天刷新（上次：{refreshed}）。MCP ✓ 表示官方文档写明支持 MCP；— 表示文档未提及。",
+    "contents": "目录",
+    "quickPicks": "快速推荐",
+    "terminal": "终端智能体",
+    "editor": "编辑器与桌面智能体",
+    "cloud": "云端智能体",
+    "install": "安装",
+    "toolsTitle": "可跨智能体使用的工具",
+    "changesTitle": "已更名、合并或停止维护",
+    "contributing": "参与贡献",
+    "license": "许可证",
+    "qpFree": "**免费，无需订阅：**{janus}（仅免费模型）、{junie}（免费 Junie Lite 模型，优惠截至 2026 年 12 月 31 日）、{antigravity}（免费套餐）、{zed}（使用自己的密钥时免费）。",
+    "qpByok": "**开源，自带密钥：**{opencode}、{goose}、{codewhale}、{cline}、{kilo}。",
+    "qpLocal": "**本地模型：**{aider}、{goose}、{codewhale}、{cline}、{kilo}。",
+    "qpSubs": "**使用已付费的订阅：**{claude}（Claude）、{codex}（ChatGPT）、{copilot}（Copilot）、{kimi}（Kimi）、{qwen}（Qwen）。",
+    "qpAway": "**离开时也能继续工作：**{claudeweb}、{codexcloud}、{copilotcloud}、{devin}、{jules}。",
+    "qpMany": "**同时运行多个智能体：**见 {manyLink}。",
+    "thAgent": "智能体",
+    "thStands": "主要特点",
+    "thModels": "模型",
+    "thMcp": "MCP",
+    "thPrice": "价格",
+    "thLicense": "许可证",
+    "thStars": "★",
+    "thUpdated": "更新",
+    "whereElse": "各智能体的其他运行环境",
+    "installIntro": "macOS 和 Linux 的官方一行安装命令。Windows 及其他安装方式请查看各智能体文档的链接。",
+    "installShow": "显示安装命令",
+    "noInstall": "从官网下载",
+    "thWas": "原名称",
+    "thNow": "现状",
+    "thWhen": "时间",
+    "thDetails": "详情",
+    "source": "来源",
+    "contribText": "在 {agentsFile} 或 {toolsFile} 中添加或修正条目，并提交附有官方来源链接的 pull request。README 由这些文件生成，请勿手动编辑。参见 {contribFile}。",
+    "translationNote": "本 README 译自英文 README，内容与英文版一致。",
+    "repoLink": "仓库"
+  },
+  "agents": {
+    "Aider": {
+      "note": "为整个代码库建立映射，并将每次改动自动提交到 git。",
+      "models": "几乎所有 LLM，包括本地模型",
+      "price": "免费，开源",
+      "also": "IDE 监听模式、浏览器"
+    },
+    "Amp": {
+      "note": "每个线程可以在独立的云端机器（orb）中运行。",
+      "models": "多家实验室的前沿模型，或你自己的 ChatGPT 或 Claude 订阅",
+      "price": "使用自己的订阅或密钥时免费；Individual $20/月",
+      "also": "Web、桌面和移动应用，云端 orb"
+    },
+    "Antigravity CLI": {
+      "note": "Google 的终端客户端（`agy`），与 Antigravity 应用使用同一引擎。",
+      "models": "Gemini 4 和 3.x、Claude Sonnet 5.5 和 Opus 5.5",
+      "price": "免费套餐；Google AI 套餐提供更多额度",
+      "also": "桌面应用、IDE 扩展、远程智能体"
+    },
+    "Auggie": {
+      "note": "Augment 基于上下文引擎的终端智能体，提供用于 CI 的 print 模式。",
+      "models": "Claude、GPT、Gemini、Grok、DeepSeek、Kimi、GLM",
+      "price": "Standard $20/月；Business $100/月",
+      "also": "GitHub Actions"
+    },
+    "Claude Code": {
+      "note": "支持插件、技能、子智能体和 hooks；会读取 AGENTS.md。",
+      "models": "Claude；CLI 和 IDE 中可使用第三方提供商",
+      "price": "Claude 订阅或 Anthropic Console 账户",
+      "also": "VS Code、JetBrains、桌面、Web、Slack"
+    },
+    "Codewhale": {
+      "note": "用 Rust 编写的智能体，无需账户，可将工作拆分给多个子智能体。",
+      "models": "通过 50 条提供商路由使用 105 个模型，另支持本地运行器",
+      "price": "免费；自带密钥或本地模型",
+      "also": "浏览器客户端、桌面应用"
+    },
+    "Codex CLI": {
+      "note": "OpenAI 的本地智能体；支持技能和 AGENTS.md。",
+      "models": "OpenAI，通过 ChatGPT 套餐或 API 密钥",
+      "price": "ChatGPT Plus、Pro、Business、Edu 或 Enterprise，或 API 密钥",
+      "also": "IDE 扩展、桌面应用、Codex Web"
+    },
+    "Command Code": {
+      "note": "专为开放模型设计，可修复工具调用。",
+      "models": "Anthropic、OpenAI、Google、xAI、DeepSeek、Qwen、Kimi、GLM 等",
+      "price": "$1/月起",
+      "also": "桌面应用、云端沙箱、IDE 扩展"
+    },
+    "Copilot CLI": {
+      "note": "GitHub 的终端智能体；会读取 AGENTS.md、CLAUDE.md 和 GEMINI.md。",
+      "models": "Copilot 模型；你自己的 OpenAI、Azure、Anthropic 或兼容端点",
+      "price": "Copilot 订阅",
+      "also": "云端会话、用于编辑器的 ACP"
+    },
+    "Crush": {
+      "note": "Charm 推出的单文件智能体，支持 LSP，可在所有主流操作系统上运行。",
+      "models": "任何兼容 OpenAI 或 Anthropic 的 API",
+      "price": "自带密钥",
+      "also": ""
+    },
+    "DeepSeek Harness": {
+      "note": "开发者预览版，包括 UI 在内的一切都是插件。",
+      "models": "DeepSeek；其他兼容 OpenAI 的端点",
+      "price": "免费；需 DeepSeek API 密钥",
+      "also": "桌面应用、Web UI"
+    },
+    "Droid": {
+      "note": "Factory 的智能体，提供可持久运行的云端机器处理后台任务。",
+      "models": "多个提供商",
+      "price": "使用自己的模型时免费；Pro $20/月",
+      "also": "桌面、Web、移动端、Slack、Jira、CI"
+    },
+    "FuXi": {
+      "note": "单个 Go 二进制文件，支持按成本路由和提供商故障切换。",
+      "models": "FuXi 托管的模型或你自己的密钥",
+      "price": "需要账户",
+      "also": ""
+    },
+    "Gemini CLI": {
+      "note": "自 2026 年 6 月 18 日起，免费用户和 Google One 用户改用 Antigravity CLI。",
+      "models": "Gemini",
+      "price": "付费 Google AI 套餐或 API 密钥",
+      "also": "IDE 集成"
+    },
+    "goose": {
+      "note": "通用智能体，支持 YAML recipe 和 70 多个 MCP 扩展。",
+      "models": "85 个以上提供商，包括本地模型",
+      "price": "免费；向模型提供商付费",
+      "also": "桌面应用、用于编辑器的 ACP"
+    },
+    "Grok CLI": {
+      "note": "社区项目，并非 xAI 出品；支持技能、子智能体和 hooks。",
+      "models": "xAI Grok API",
+      "price": "免费；需 xAI API 密钥",
+      "also": "Telegram 远程控制"
+    },
+    "Janus": {
+      "note": "基于 pi 构建；将每个请求路由到当前可用的最佳免费模型。",
+      "models": "通过 OpenRouter、Gemini 和 Groq 使用免费模型",
+      "price": "免费",
+      "also": ""
+    },
+    "jcode": {
+      "note": "Rust 编写的 harness，可用较少内存并行运行大量智能体。",
+      "models": "Claude 和 GPT 模型",
+      "price": "$10/月起，含 $40 额度",
+      "also": "桌面和 iPhone 测试版、云端会话"
+    },
+    "Junie CLI": {
+      "note": "显示每次会话的费用。",
+      "models": "免费的 Junie Lite、自己的密钥或 JetBrains AI 额度",
+      "price": "拥有 JetBrains 账户即可免费使用（优惠截至 2026 年 12 月 31 日）",
+      "also": "JetBrains IDE、GitHub Action、GitLab CI"
+    },
+    "Kimi Code CLI": {
+      "note": "取代已归档的 Python 版 Kimi CLI。",
+      "models": "Kimi K3 和 K3.1",
+      "price": "Kimi 会员",
+      "also": "桌面应用、VS Code、Web"
+    },
+    "Mistral Vibe": {
+      "note": "执行有风险的操作前会先询问。",
+      "models": "Mistral；离线模型",
+      "price": "包含在 Mistral 套餐中，受套餐限额约束",
+      "also": "VS Code、Web、桌面"
+    },
+    "Open Interpreter": {
+      "note": "针对低成本模型优化的 Rust 智能体；可模拟其他智能体的 harness。",
+      "models": "开放模型；任何兼容 OpenAI 的提供商",
+      "price": "免费；自带密钥",
+      "also": "用于编辑器的 ACP"
+    },
+    "OpenCode": {
+      "note": "开源智能体，支持插件和自定义命令。",
+      "models": "通过 /connect 接入多个提供商",
+      "price": "免费；可选 OpenCode Go $10/月",
+      "also": "桌面应用、Web"
+    },
+    "pi": {
+      "note": "极简 harness；有意不提供子智能体和计划模式。",
+      "models": "OpenAI、Anthropic、Google 等",
+      "price": "免费；订阅或 API 密钥",
+      "also": "SDK、RPC 模式"
+    },
+    "Qwen Code": {
+      "note": "支持技能、子智能体和 hooks。",
+      "models": "Qwen、DeepSeek、MiniMax、Z.AI、Kimi、OpenRouter、自定义",
+      "price": "Qwen Plus 或 Pro 订阅，或 API 密钥",
+      "also": "VS Code（测试版）、Zed、JetBrains"
+    },
+    "Warp": {
+      "note": "智能体 CLI，外加本地和云端子智能体。",
+      "models": "OpenAI、Anthropic、Google、xAI、开放模型；自己的密钥",
+      "price": "使用自己的密钥可用免费套餐；另有付费套餐",
+      "also": "Warp 终端、云端智能体"
+    },
+    "Cline": {
+      "note": "每个操作都需要你批准。",
+      "models": "Claude、GPT、Gemini、本地模型、任何兼容 OpenAI 的模型",
+      "price": "免费；为推理付费或自带密钥；ClinePass $9.99/月",
+      "also": "VS Code、JetBrains、CLI、桌面"
+    },
+    "Devin Desktop (formerly Windsurf)": {
+      "note": "管理本地和云端智能体的控制中心。",
+      "models": "组合使用多种前沿模型",
+      "price": "免费；Pro $20/月",
+      "also": "JetBrains、CLI、Devin Cloud"
+    },
+    "Grok Build (formerly Cursor)": {
+      "note": "Cursor 的智能体，在 Cursor 并入 SpaceX 后更名。",
+      "models": "OpenAI、Anthropic、Gemini、SpaceXAI 和 Cursor 模型",
+      "price": "基于额度的套餐",
+      "also": "终端（`grok`）、云端智能体、移动端"
+    },
+    "Kilo Code": {
+      "note": "其 CLI 是 OpenCode 的分支。",
+      "models": "500 多个模型、自己的密钥、本地模型",
+      "price": "按提供商价格计费，不加价",
+      "also": "VS Code、JetBrains、CLI、桌面、云端"
+    },
+    "Kiro": {
+      "note": "规格驱动：spec、steering 和 hooks 都放在同一个 .kiro/ 文件夹中。",
+      "models": "Claude、GPT、DeepSeek、Qwen 或 Auto",
+      "price": "免费，50 额度；Pro $20/月",
+      "also": "VS Code、CLI、Web、移动端"
+    },
+    "Zed": {
+      "note": "原生编辑器，可并行运行多个智能体线程。",
+      "models": "Zed 托管模型、自己的密钥、订阅、本地模型",
+      "price": "使用自己的密钥时免费；Pro $10/月",
+      "also": "通过 ACP 运行外部智能体"
+    },
+    "Zoo Code": {
+      "note": "Roo Code 的社区延续版，提供 Code、Architect、Ask 和 Debug 模式。",
+      "models": "Claude、GPT、Gemini、Kimi、GLM、Grok、MiniMax 等",
+      "price": "未说明",
+      "also": "VS Code"
+    },
+    "Devin": {
+      "note": "每个会话在独立虚拟机中运行，合上笔记本后仍会继续。",
+      "models": "组合使用多种前沿模型",
+      "price": "Pro 起包含，$20/月",
+      "also": "Slack、Teams、Linear、Jira"
+    },
+    "Jules": {
+      "note": "异步智能体，会将你的仓库克隆到云端虚拟机中。",
+      "models": "Gemini",
+      "price": "免费层每天 15 个任务；另有 Pro 和 Ultra",
+      "also": "GitHub issue 标签"
+    },
+    "OpenHands": {
+      "note": "可在本地、Docker、虚拟机或云端后端运行智能体。",
+      "models": "任何 LLM；也可运行 ACP 智能体",
+      "price": "免费开源；提供免费托管层",
+      "also": "自托管 Agent Canvas、SDK"
+    },
+    "Claude Code on the web": {
+      "note": "在云端虚拟机中运行的 Claude Code 会话，可持续运行并创建 pull request。",
+      "models": "Claude",
+      "price": "Pro、Max、Ultra、Team 或 Enterprise 套餐；虚拟机不额外收费",
+      "also": "浏览器、Claude 移动应用、桌面、`claude --cloud`"
+    },
+    "Codex cloud": {
+      "note": "在云端工作区中运行 Codex 任务，并审查 pull request。",
+      "models": "OpenAI",
+      "price": "包含在 ChatGPT Plus、Pro 和 Business 中",
+      "also": "ChatGPT Web 和桌面版、移动端、CLI、GitHub"
+    },
+    "Copilot cloud agent": {
+      "note": "研究仓库，在云端环境中修改代码并创建 pull request。",
+      "models": "Copilot 模型，取决于套餐",
+      "price": "付费 Copilot 套餐",
+      "also": "github.com、GitHub Mobile、VS Code、Copilot CLI"
+    },
+    "Grok Build cloud agents": {
+      "note": "来自原 Cursor 团队的云端智能体和自动化功能。",
+      "models": "Grok 和 Composer；第三方模型按 API 价格计费",
+      "price": "Premium 及以上套餐",
+      "also": "桌面应用、GitHub、GitLab、Slack、Linear"
+    },
+    "Kilo Cloud Agents": {
+      "note": "在隔离的 Linux 容器中运行，可替你提交和推送代码。",
+      "models": "500 多个模型",
+      "price": "计算资源 $0.60/小时起，另加模型用量",
+      "also": "Web、`kilo cloud`、webhooks、定时任务"
+    }
+  },
+  "tools": {
+    "cc-switch": "在一个桌面应用中统一管理 Claude Code、Codex、OpenCode、DeepSeek Harness 等。",
+    "Orca": "使用你自己的订阅运行一组智能体（Claude Code、Codex、Grok 等）。",
+    "Agent of Empires": "通过 TUI 或 Web（包括移动端）管理多个 Claude Code 和 OpenCode 智能体。",
+    "Vibe Kanban": "看板工具，可将任务分派给 Claude Code、Codex 或其他智能体。",
+    "Zeron": "面向 Claude Code、Codex、Cursor、Devin 等智能体的原生控制平面。",
+    "claude_codex_bridge": "在同一个可视化工作区中混合使用 Codex、Claude、Gemini、Kimi、Qwen、Copilot、pi 和 OpenCode。",
+    "Agentrove": "自托管工作区，可运行 Claude Code、Codex、Copilot、Cursor、Grok 和 OpenCode。",
+    "claude-mem": "记录并压缩智能体的操作，为任何智能体跨会话保留上下文。",
+    "codegraph": "预先建立索引并保持同步的代码知识图谱，适用于 Claude Code、Codex、Gemini、Cursor 和 OpenCode。",
+    "planning-with-files": "基于文件的计划，在崩溃和长时间任务中也不会丢失。",
+    "wshobson/agents": "适用于 Claude Code、Codex、Cursor、OpenCode、Antigravity 和 Copilot 的插件、智能体、技能和命令。",
+    "awesome-agent-skills": "来自官方团队和社区的 1,000 多个智能体技能。",
+    "ECC": "为智能体 harness 提供技能、记忆和安全扩展。",
+    "agents-cli": "Google 推出的 CLI 和技能，教任何编程智能体构建和部署 AI 智能体。",
+    "cc-safety-net": "在智能体执行前拦截具有破坏性的 git 和文件系统命令。",
+    "AGENTS.md": "纯 markdown 文件，告诉任何编程智能体如何在你的仓库中工作。",
+    "Model Context Protocol": "将智能体连接到工具和数据的标准方式；附参考服务器。",
+    "Agent Client Protocol": "让 Zed、JetBrains 等编辑器运行任何兼容的智能体。"
+  },
+  "groups": {
+    "Run several agents side by side": "并行运行多个智能体",
+    "Memory and codebase context": "记忆与代码库上下文",
+    "Skills, subagents and plugins": "技能、子智能体与插件",
+    "Safety": "安全",
+    "Standards": "标准"
+  },
+  "changes": {
+    "Cursor": {
+      "was": "Cursor",
+      "now": "Grok Build",
+      "when": "2026",
+      "detail": "cursor.com 上写着“Cursor is now Grok Build”，并称 Cursor 已并入 SpaceX。"
+    },
+    "Windsurf": {
+      "was": "Windsurf",
+      "now": "Devin Desktop",
+      "when": "2026",
+      "detail": "windsurf.com 重定向到 Devin Desktop；套餐和价格不变。"
+    },
+    "Continue": {
+      "was": "Continue",
+      "now": "加入 Cursor",
+      "when": "2026",
+      "detail": "仓库已设为只读，不再维护。"
+    },
+    "Roo Code": {
+      "was": "Roo Code",
+      "now": "已关闭",
+      "when": "2026 年 5 月 15 日",
+      "detail": "README 指向延续该项目的 Zoo Code，以及 Cline。"
+    },
+    "Gemini CLI (unpaid and Google One users)": {
+      "was": "Gemini CLI（免费用户和 Google One 用户）",
+      "now": "Antigravity CLI",
+      "when": "2026 年 6 月 18 日",
+      "detail": "付费层和 API 密钥仍可在 Gemini CLI 中使用。"
+    },
+    "Kimi CLI (Python)": {
+      "was": "Kimi CLI（Python）",
+      "now": "Kimi Code CLI",
+      "when": "2026",
+      "detail": "Python 版本已归档。"
+    },
+    "OpenHands CLI": {
+      "was": "OpenHands CLI",
+      "now": "Agent Canvas 和 SDK",
+      "when": "2026",
+      "detail": "文档称 CLI 已不再积极维护。"
+    },
+    "DeepSeek-Reasonix": {
+      "was": "DeepSeek-Reasonix",
+      "now": "已归档",
+      "when": "2026",
+      "detail": "仓库已归档。"
+    },
+    "Plandex": {
+      "was": "Plandex",
+      "now": "无更新",
+      "when": "自 2025 年 10 月起",
+      "detail": "最后一次提交在 2025 年 10 月。"
+    },
+    "Amazon Q Developer IDE plugins": {
+      "was": "Amazon Q Developer IDE 插件",
+      "now": "Kiro（AWS 推荐）",
+      "when": "支持于 2027 年 4 月 30 日结束",
+      "detail": "AWS 引导 IDE 插件用户改用 Kiro。"
+    }
+  }
+}

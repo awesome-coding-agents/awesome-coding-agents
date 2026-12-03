@@ -1,0 +1,362 @@
+<p align="center"><img src="assets/banner.svg" alt="Awesome Coding Agents" width="100%"></p>
+
+# Awesome Coding Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+[English](README.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português (Brasil)](README.pt-BR.md) · **Türkçe** · [简体中文](README.zh-CN.md)
+
+> AI kodlama agent'larının yan yana karşılaştırması: terminal agent'ları, editör agent'ları ve bulut agent'ları ile hepsinde çalışan araçlar.
+
+Bilgiler her agent'ın resmi dokümantasyonundan alınmış ve 2026-12-03 tarihinde kontrol edilmiştir. Yıldız sayıları ve son güncelleme tarihleri her gün yenilenir (son: 2026-12-03). MCP ✓, resmi dokümantasyonun MCP desteğini belirttiği anlamına gelir; — ise bu konuda bilgi olmadığını gösterir.
+
+Bu README, İngilizce README'nin çevirisidir; içerdiği bilgiler İngilizce sürümle aynıdır.
+
+## İçindekiler
+
+- [Hızlı seçimler](#hızlı-seçimler)
+- [Terminal agent'ları](#terminal-agentları)
+- [Editör ve masaüstü agent'ları](#editör-ve-masaüstü-agentları)
+- [Bulut agent'ları](#bulut-agentları)
+- [Kurulum](#kurulum)
+- [Birden fazla agent'la çalışan araçlar](#birden-fazla-agentla-çalışan-araçlar)
+  - [Birden fazla agent'ı yan yana çalıştırın](#birden-fazla-agentı-yan-yana-çalıştırın)
+  - [Bellek ve kod tabanı bağlamı](#bellek-ve-kod-tabanı-bağlamı)
+  - [Skill'ler, subagent'lar ve plugin'ler](#skilller-subagentlar-ve-pluginler)
+  - [Güvenlik](#güvenlik)
+  - [Standartlar](#standartlar)
+- [Adı değişen, birleşen veya sonlandırılanlar](#adı-değişen-birleşen-veya-sonlandırılanlar)
+- [Katkıda bulunma](#katkıda-bulunma)
+
+## Hızlı seçimler
+
+- **Ücretsiz, abonelik gerekmez:** [Janus](https://github.com/janus-sh/Janus) (yalnızca ücretsiz modeller), [Junie CLI](https://junie.jetbrains.com/) (ücretsiz Junie Lite modeli, teklif 31 Aralık 2026'ya kadar), [Antigravity CLI](https://antigravity.google/docs/overview?tab=cli) (ücretsiz plan), [Zed](https://zed.dev/docs/ai) (kendi anahtarlarınızla ücretsiz).
+- **Açık kaynak, kendi anahtarınızla:** [OpenCode](https://opencode.ai/docs), [goose](https://goose-docs.ai/), [Codewhale](https://codewhale.net/), [Cline](https://cline.bot/), [Kilo Code](https://kilo.ai/).
+- **Yerel modeller:** [Aider](https://aider.chat/), [goose](https://goose-docs.ai/), [Codewhale](https://codewhale.net/), [Cline](https://cline.bot/), [Kilo Code](https://kilo.ai/).
+- **Zaten ödediğiniz aboneliği kullanın:** [Claude Code](https://code.claude.com/docs/en/overview) (Claude), [Codex CLI](https://github.com/openai/codex) (ChatGPT), [Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli) (Copilot), [Kimi Code CLI](https://www.kimi.com/code/docs/en/) (Kimi), [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview) (Qwen).
+- **Siz yokken çalışmaya devam eder:** [Claude Code on the web](https://code.claude.com/docs/en/claude-code-on-the-web), [Codex cloud](https://learn.chatgpt.com/codex/cloud), [Copilot cloud agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent), [Devin](https://devin.ai/), [Jules](https://jules.google/).
+- **Aynı anda birden fazla agent:** bkz. [Birden fazla agent'ı yan yana çalıştırın](#birden-fazla-agentı-yan-yana-çalıştırın).
+
+## Terminal agent'ları
+
+| Agent | Öne çıkan özellik | Modeller | MCP | Fiyat | Lisans | ★ | Güncelleme |
+|---|---|---|:-:|---|---|--:|---|
+| [Aider](https://aider.chat/) | Kod tabanınızın tamamını haritalar ve her değişikliği otomatik olarak git'e commit'ler. | Yerel modeller dahil neredeyse her LLM | — | Ücretsiz, açık kaynak | Apache-2.0 | [50k](https://github.com/Aider-AI/aider) | 2026-05-22 |
+| [Amp](https://ampcode.com/) | Her thread kendi bulut makinesinde (orb) çalışabilir. | Birçok laboratuvarın öncü modelleri veya kendi ChatGPT ya da Claude aboneliğiniz | ✓ | Kendi aboneliğiniz veya anahtarınızla ücretsiz; Individual $20/ay | Closed | — | — |
+| [Antigravity CLI](https://antigravity.google/docs/overview?tab=cli) | Google'ın Antigravity uygulamasıyla aynı motoru kullanan terminal istemcisi (`agy`). | Gemini 4 ve 3.x, Claude Sonnet 5.5 ve Opus 5.5 | ✓ | Ücretsiz plan; Google AI planlarıyla daha fazlası | Closed | [3.4k](https://github.com/google-antigravity/antigravity-cli) | 2026-12-03 |
+| [Auggie](https://docs.augmentcode.com/cli/overview) | Augment'in context engine tabanlı terminal agent'ı; CI için print modu var. | Claude, GPT, Gemini, Grok, DeepSeek, Kimi, GLM | ✓ | Standard $20/ay; Business $100/ay | Not stated | [297](https://github.com/augmentcode/auggie) | 2026-12-03 |
+| [Claude Code](https://code.claude.com/docs/en/overview) | Plugin'ler, skill'ler, subagent'lar ve hook'lar; AGENTS.md dosyasını okur. | Claude; CLI ve IDE'lerde üçüncü taraf sağlayıcılar | ✓ | Claude aboneliği veya Anthropic Console hesabı | Closed | [158k](https://github.com/anthropics/claude-code) | 2026-12-03 |
+| [Codewhale](https://codewhale.net/) | Hesap gerektirmeyen ve işi sub-agent'lara bölen Rust agent'ı. | 50 sağlayıcı rotası üzerinden 105 model ve yerel çalıştırıcılar | ✓ | Ücretsiz; kendi anahtarınızı veya yerel bir modeli kullanın | MIT | [41k](https://github.com/codewhale-hq/Codewhale) | 2026-12-03 |
+| [Codex CLI](https://github.com/openai/codex) | OpenAI'nin yerel agent'ı; skill'leri ve AGENTS.md'yi destekler. | OpenAI, ChatGPT planı veya API anahtarıyla | ✓ | ChatGPT Plus, Pro, Business, Edu veya Enterprise ya da API anahtarı | Apache-2.0 | [137k](https://github.com/openai/codex) | 2026-12-03 |
+| [Command Code](https://commandcode.ai/) | Açık modeller için geliştirildi; tool call onarımı içerir. | Anthropic, OpenAI, Google, xAI, DeepSeek, Qwen, Kimi, GLM ve diğerleri | ✓ | Aylık $1'dan başlar | Not stated | [4.3k](https://github.com/CommandCodeAI/command-code) | 2026-11-27 |
+| [Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli) | GitHub'ın terminaldeki agent'ı; AGENTS.md, CLAUDE.md ve GEMINI.md dosyalarını okur. | Copilot modelleri; kendi OpenAI, Azure, Anthropic veya uyumlu endpoint'iniz | ✓ | Copilot aboneliği | Closed | [11k](https://github.com/github/copilot-cli) | 2026-12-03 |
+| [Crush](https://crush.charm.land/) | Charm'ın LSP destekli, tek binary'lik agent'ı; tüm büyük işletim sistemlerinde çalışır. | OpenAI veya Anthropic uyumlu herhangi bir API | ✓ | Kendi anahtarınızla | FSL-1.1-MIT | [29k](https://github.com/charmbracelet/crush) | 2026-12-03 |
+| [DeepSeek Harness](https://deepseek.com/harness) | Arayüz dahil her şeyin bir plugin olduğu geliştirici önizlemesi. | DeepSeek; diğer OpenAI uyumlu endpoint'ler | — | Ücretsiz; DeepSeek API anahtarı | MIT | [291k](https://github.com/deepseek-ai/deepseek-harness) | 2026-11-28 |
+| [Droid](https://docs.factory.com/) | Factory'nin agent'ı; arka plan işleri için kalıcı bulut makineleri sunar. | Birden fazla sağlayıcı | ✓ | Kendi modellerinizle ücretsiz; Pro $20/ay | Closed | — | — |
+| [FuXi](https://github.com/fuxicodex/Fuxi) | Maliyete duyarlı yönlendirme ve sağlayıcı failover'ı olan tek Go binary'si. | FuXi tarafından yönetilen modeller veya kendi anahtarlarınız | ✓ | Hesap gerekli | Closed | [3.2k](https://github.com/fuxicodex/Fuxi) | 2026-11-24 |
+| [Gemini CLI](https://geminicli.com/) | 18 Haziran 2026'dan beri ücretsiz ve Google One kullanıcıları için yerini Antigravity CLI'ya bıraktı. | Gemini | ✓ | Ücretli Google AI planları veya API anahtarı | Apache-2.0 | [110k](https://github.com/google-gemini/gemini-cli) | 2026-12-03 |
+| [goose](https://goose-docs.ai/) | YAML tarifleri ve 70+ MCP eklentisi olan genel amaçlı agent. | Yerel modeller dahil 85+ sağlayıcı | ✓ | Ücretsiz; model sağlayıcınıza ödeme yaparsınız | Apache-2.0 | [57k](https://github.com/aaif-goose/goose) | 2026-12-03 |
+| [Grok CLI](https://github.com/superagent-ai/grok-cli) | xAI tarafından yapılmamış bir topluluk projesi; skill'ler, sub-agent'lar ve hook'lar. | xAI Grok API | ✓ | Ücretsiz; xAI API anahtarı | MIT | [3.5k](https://github.com/superagent-ai/grok-cli) | 2026-07-06 |
+| [Janus](https://github.com/janus-sh/Janus) | pi üzerine kurulu; her isteği o anda çalışan en iyi ücretsiz modele yönlendirir. | OpenRouter, Gemini ve Groq üzerinden ücretsiz modeller | — | Ücretsiz | MIT | [6.6k](https://github.com/janus-sh/Janus) | 2026-11-26 |
+| [jcode](https://jcode.sh/) | Az bellekle çok sayıda agent'ı paralel çalıştırmak için Rust harness'ı. | Claude ve GPT modelleri | — | Aylık $10'dan başlar, $40 kredi dahil | MIT | [22k](https://github.com/1jehuang/jcode) | 2026-12-03 |
+| [Junie CLI](https://junie.jetbrains.com/) | Her oturumun maliyetini gösterir. | Ücretsiz Junie Lite, kendi anahtarınız veya JetBrains AI kredileri | — | JetBrains hesabıyla ücretsiz (teklif 31 Aralık 2026'ya kadar) | Closed | — | — |
+| [Kimi Code CLI](https://www.kimi.com/code/docs/en/) | Arşivlenen Python tabanlı Kimi CLI'nın yerini alır. | Kimi K3 ve K3.1 | ✓ | Kimi üyeliği | MIT | [8.4k](https://github.com/MoonshotAI/kimi-code) | 2026-12-03 |
+| [Mistral Vibe](https://docs.mistral.ai/vibe/code/overview) | Riskli işlemlerden önce onay ister. | Mistral; çevrimdışı modeller | ✓ | Mistral planınıza dahil, plan limitleriyle | Apache-2.0 | [5.6k](https://github.com/mistralai/mistral-vibe) | 2026-12-03 |
+| [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Düşük maliyetli modeller için ayarlanmış Rust agent'ı; diğer agent'ların harness'larını taklit edebilir. | Açık modeller; OpenAI uyumlu herhangi bir sağlayıcı | ✓ | Ücretsiz; kendi anahtarınızla | Apache-2.0 | [69k](https://github.com/openinterpreter/openinterpreter) | 2026-12-03 |
+| [OpenCode](https://opencode.ai/docs) | Plugin'ler ve özel komutlar sunan açık kaynak agent. | /connect ile birçok sağlayıcı | ✓ | Ücretsiz; isteğe bağlı OpenCode Go $10/ay | MIT | [231k](https://github.com/anomalyco/opencode) | 2026-12-03 |
+| [pi](https://github.com/earendil-works/pi) | Minimal harness; sub-agent'ları ve plan modunu bilerek içermez. | OpenAI, Anthropic, Google ve diğerleri | — | Ücretsiz; abonelik veya API anahtarı | MIT | [125k](https://github.com/earendil-works/pi) | 2026-12-03 |
+| [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview) | Skill'ler, sub-agent'lar ve hook'lar. | Qwen, DeepSeek, MiniMax, Z.AI, Kimi, OpenRouter, özel | ✓ | Qwen Plus veya Pro aboneliği ya da API anahtarı | Apache-2.0 | [31k](https://github.com/QwenLM/qwen-code) | 2026-12-03 |
+| [Warp](https://warp.dev/agent-cli) | Agent CLI'ı ile yerel ve bulut sub-agent'ları. | OpenAI, Anthropic, Google, xAI, açık modeller; kendi anahtarlarınız | ✓ | Kendi anahtarınızla ücretsiz plan; ücretli planlar | AGPL-3.0 | [66k](https://github.com/warpdotdev/warp) | 2026-12-03 |
+
+<details>
+<summary>Her agent'ın başka nerelerde çalıştığı</summary>
+
+- **Aider**: IDE izleme modu, tarayıcı
+- **Amp**: Web, masaüstü ve mobil uygulamalar, bulut orb'ları
+- **Antigravity CLI**: Masaüstü uygulaması, IDE eklentileri, uzak agent'lar
+- **Auggie**: GitHub Actions
+- **Claude Code**: VS Code, JetBrains, masaüstü, web, Slack
+- **Codewhale**: Tarayıcı istemcisi, masaüstü uygulaması
+- **Codex CLI**: IDE eklentisi, masaüstü uygulaması, Codex Web
+- **Command Code**: Masaüstü uygulaması, bulut sandbox'ları, IDE eklentileri
+- **Copilot CLI**: Bulut oturumları, editörler için ACP
+- **DeepSeek Harness**: Masaüstü uygulaması, web arayüzü
+- **Droid**: Masaüstü, web, mobil, Slack, Jira, CI
+- **Gemini CLI**: IDE entegrasyonu
+- **goose**: Masaüstü uygulaması, editörler için ACP
+- **Grok CLI**: Telegram ile uzaktan kontrol
+- **jcode**: Masaüstü ve iPhone betaları, bulut oturumları
+- **Junie CLI**: JetBrains IDE'leri, GitHub Action, GitLab CI
+- **Kimi Code CLI**: Masaüstü uygulaması, VS Code, web
+- **Mistral Vibe**: VS Code, web, masaüstü
+- **Open Interpreter**: Editörler için ACP
+- **OpenCode**: Masaüstü uygulaması, web
+- **pi**: SDK, RPC modu
+- **Qwen Code**: VS Code (beta), Zed, JetBrains
+- **Warp**: Warp terminali, bulut agent'ları
+
+</details>
+
+## Editör ve masaüstü agent'ları
+
+| Agent | Öne çıkan özellik | Modeller | MCP | Fiyat | Lisans | ★ | Güncelleme |
+|---|---|---|:-:|---|---|--:|---|
+| [Cline](https://cline.bot/) | Her işlem sizin onayınızı gerektirir. | Claude, GPT, Gemini, yerel, OpenAI uyumlu herhangi bir model | ✓ | Ücretsiz; inference için ödeme yapın veya kendi anahtarınızı kullanın; ClinePass $9.99/ay | Apache-2.0 | [72k](https://github.com/cline/cline) | 2026-12-03 |
+| [Devin Desktop (formerly Windsurf)](https://devin.ai/desktop) | Yerel ve bulut agent'ları için komuta merkezi. | Öncü modelleri bir arada kullanır | ✓ | Ücretsiz; Pro $20/ay | Closed | — | — |
+| [Grok Build (formerly Cursor)](https://docs.grok.com/build/overview) | Cursor'ın SpaceX'e katılmasından sonra yeniden adlandırılan Cursor agent'ı. | OpenAI, Anthropic, Gemini, SpaceXAI ve Cursor modelleri | ✓ | Kredi tabanlı planlar | Closed | — | — |
+| [Kilo Code](https://kilo.ai/) | CLI'ı, OpenCode'un bir fork'udur. | 500+ model, kendi anahtarlarınız, yerel modeller | ✓ | Ek ücret olmadan sağlayıcı fiyatları | MIT | [28k](https://github.com/Kilo-Org/kilocode) | 2026-12-03 |
+| [Kiro](https://kiro.dev/) | Spec odaklı: spec'ler, steering ve hook'lar tek bir .kiro/ klasöründe. | Claude, GPT, DeepSeek, Qwen veya Auto | ✓ | Ücretsiz, 50 kredi; Pro $20/ay | Closed | [4.5k](https://github.com/kirodotdev/Kiro) | 2026-11-23 |
+| [Zed](https://zed.dev/docs/ai) | Birden fazla agent thread'ini paralel çalıştıran native editör. | Zed tarafından barındırılan, kendi anahtarlarınız, abonelikler, yerel | ✓ | Kendi anahtarlarınızla ücretsiz; Pro $10/ay | Open source | [96k](https://github.com/zed-industries/zed) | 2026-12-03 |
+| [Zoo Code](https://www.zoocode.dev) | Roo Code'un topluluk tarafından sürdürülen devamı; Code, Architect, Ask ve Debug modları var. | Claude, GPT, Gemini, Kimi, GLM, Grok, MiniMax ve diğerleri | ✓ | Belirtilmemiş | Apache-2.0 | [2.2k](https://github.com/Zoo-Code-Org/Zoo-Code) | 2026-12-03 |
+
+## Bulut agent'ları
+
+| Agent | Öne çıkan özellik | Modeller | MCP | Fiyat | Lisans | ★ | Güncelleme |
+|---|---|---|:-:|---|---|--:|---|
+| [Claude Code on the web](https://code.claude.com/docs/en/claude-code-on-the-web) | Bulut VM'lerinde çalışmaya devam eden ve pull request açabilen Claude Code oturumları. | Claude | ✓ | Pro, Max, Ultra, Team veya Enterprise planı; VM için ek ücret yok | Closed | — | — |
+| [Codex cloud](https://learn.chatgpt.com/codex/cloud) | Codex görevlerini bulut çalışma alanlarında çalıştırır ve pull request'leri inceler. | OpenAI | — | ChatGPT Plus, Pro ve Business'a dahil | Closed | — | — |
+| [Copilot cloud agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent) | Repo'yu inceler, değişiklikleri bulut ortamında yapar ve pull request açar. | Plana göre Copilot modelleri | ✓ | Ücretli Copilot planı | Closed | — | — |
+| [Devin](https://devin.ai/) | Her oturum kendi VM'inde çalışır ve dizüstü bilgisayarınız kapalıyken de devam eder. | Öncü modelleri bir arada kullanır | ✓ | Pro'dan itibaren dahil, $20/ay | Closed | — | — |
+| [Grok Build cloud agents](https://docs.grok.com/build/agents-window/models-and-pricing) | Eski Cursor ekibinden bulut agent'ları ve otomasyonlar. | Grok ve Composer; üçüncü taraf modeller API fiyatından | — | Premium plan ve üzeri | Closed | — | — |
+| [Jules](https://jules.google/) | Repo'nuzu bir bulut VM'ine klonlayan asenkron agent. | Gemini | — | Ücretsiz katman, günde 15 görev; Pro ve Ultra | Closed | — | — |
+| [Kilo Cloud Agents](https://kilo.ai/docs/code-with-ai/platforms/cloud-agent) | İzole bir Linux container'ında çalışır; sizin yerinize commit ve push yapabilir. | 500+ model | — | Hesaplama saatlik $0.60'tan başlar, model kullanımı ayrıca | MIT | [28k](https://github.com/Kilo-Org/kilocode) | 2026-12-03 |
+| [OpenHands](https://openhands.dev/) | Agent'ları yerel, Docker, VM veya bulut altyapısında çalıştırır. | Herhangi bir LLM; ACP agent'larını da çalıştırabilir | ✓ | Ücretsiz ve açık kaynak; ücretsiz barındırılan katman | MIT | [95k](https://github.com/OpenHands/OpenHands) | 2026-12-03 |
+
+## Kurulum
+
+macOS ve Linux için resmi tek satırlık kurulum komutları. Windows ve diğer seçenekler için her agent'ın dokümantasyon bağlantısını izleyin.
+
+<details>
+<summary>Kurulum komutlarını göster</summary>
+
+**[Aider](https://aider.chat/)**
+
+```sh
+curl -LsSf https://aider.chat/install.sh | sh
+```
+
+**[Amp](https://ampcode.com/)**
+
+```sh
+curl -fsSL https://ampcode.com/install.sh | bash
+```
+
+**[Antigravity CLI](https://antigravity.google/docs/overview?tab=cli)**
+
+```sh
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+```
+
+**[Auggie](https://docs.augmentcode.com/cli/overview)**
+
+```sh
+npm install -g @augmentcode/auggie
+```
+
+**[Claude Code](https://code.claude.com/docs/en/overview)**
+
+```sh
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+**[Cline](https://cline.bot/)**
+
+```sh
+npm i -g cline
+```
+
+**[Codewhale](https://codewhale.net/)**
+
+```sh
+curl -fsSL https://codewhale.net/install.sh | sh
+```
+
+**[Codex CLI](https://github.com/openai/codex)**
+
+```sh
+npm install -g @openai/codex
+```
+
+**[Command Code](https://commandcode.ai/)**
+
+```sh
+npm i -g command-code
+```
+
+**[Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli)**
+
+```sh
+npm install -g @github/copilot
+```
+
+**[Crush](https://crush.charm.land/)**
+
+```sh
+npm install -g @charmland/crush
+```
+
+**[DeepSeek Harness](https://deepseek.com/harness)**
+
+```sh
+npx @deepseek-ai/dsh web
+```
+
+**[FuXi](https://github.com/fuxicodex/Fuxi)**
+
+```sh
+curl -fsSL https://downloads.fuxicode.com/bootstrap.sh | bash
+```
+
+**[Gemini CLI](https://geminicli.com/)**
+
+```sh
+npm install -g @google/gemini-cli
+```
+
+**[goose](https://goose-docs.ai/)**
+
+```sh
+curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash
+```
+
+**[Grok Build (formerly Cursor)](https://docs.grok.com/build/overview)**
+
+```sh
+curl -fsSL https://x.ai/cli/unified/install.sh | bash
+```
+
+**[Grok CLI](https://github.com/superagent-ai/grok-cli)**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/superagent-ai/grok-cli/main/install.sh | bash
+```
+
+**[Janus](https://github.com/janus-sh/Janus)**
+
+```sh
+npm install -g @janus-sh/janus
+```
+
+**[jcode](https://jcode.sh/)**
+
+```sh
+curl -fsSL https://jcode.sh/install | bash
+```
+
+**[Junie CLI](https://junie.jetbrains.com/)**
+
+```sh
+curl -fsSL https://junie.jetbrains.com/install.sh | bash
+```
+
+**[Kilo Code](https://kilo.ai/)**
+
+```sh
+npm install -g @kilocode/cli
+```
+
+**[Kimi Code CLI](https://www.kimi.com/code/docs/en/)**
+
+```sh
+curl -fsSL https://code.kimi.ai/kimi-code/install.sh | bash
+```
+
+**[Kiro](https://kiro.dev/)**
+
+```sh
+curl -fsSL https://cli.kiro.dev/install | bash
+```
+
+**[Mistral Vibe](https://docs.mistral.ai/vibe/code/overview)**
+
+```sh
+curl -LsSf https://mistral.ai/vibe/install.sh | bash
+```
+
+**[Open Interpreter](https://github.com/openinterpreter/openinterpreter)**
+
+```sh
+curl -fsSL https://www.openinterpreter.com/install | sh
+```
+
+**[OpenCode](https://opencode.ai/docs)**
+
+```sh
+curl -fsSL https://opencode.ai/v2/install | bash
+```
+
+**[pi](https://github.com/earendil-works/pi)**
+
+```sh
+curl -fsSL https://pi.dev/install.sh | sh
+```
+
+**[Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview)**
+
+```sh
+curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash
+```
+
+**[Warp](https://warp.dev/agent-cli)**
+
+```sh
+curl -fsSL https://app.warp.dev/download/agent-cli | bash
+```
+
+</details>
+
+## Birden fazla agent'la çalışan araçlar
+
+### Birden fazla agent'ı yan yana çalıştırın
+
+- [cc-switch](https://ccswitch.io) ([repo](https://github.com/farion1231/cc-switch)) ★ 159k - Claude Code, Codex, OpenCode, DeepSeek Harness ve diğerlerini tek yerden yönetmek için masaüstü uygulaması.
+- [Orca](https://orca.dev) ([repo](https://github.com/stablyai/orca)) ★ 154k - Bir agent filosunu (Claude Code, Codex, Grok ve diğerleri) kendi aboneliklerinizle çalıştırır.
+- [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires) ★ 5.3k - Birden fazla Claude Code ve OpenCode agent'ını bir TUI'den veya web'den (mobil dahil) yönetin.
+- [Vibe Kanban](https://www.vibekanban.com/) ([repo](https://github.com/BloopAI/vibe-kanban)) ★ 29k - Görevleri Claude Code, Codex veya diğer agent'lara devreden Kanban panosu.
+- [Zeron](https://zeron.sh) ([repo](https://github.com/zeronsh/zeron)) ★ 3.9k - Claude Code, Codex, Cursor, Devin ve diğer agent'lar için native kontrol düzlemi.
+- [claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) ★ 3.6k - Codex, Claude, Gemini, Kimi, Qwen, Copilot, pi ve OpenCode'u bir arada kullanmak için tek, görünür bir çalışma alanı.
+- [Agentrove](https://github.com/Mng-dev-ai/agentrove) ★ 348 - Claude Code, Codex, Copilot, Cursor, Grok ve OpenCode çalıştırmak için self-hosted çalışma alanı.
+
+### Bellek ve kod tabanı bağlamı
+
+- [claude-mem](https://claude-mem.ai) ([repo](https://github.com/thedotmack/claude-mem)) ★ 122k - Agent'ın yaptıklarını kaydedip sıkıştırarak her agent için oturumlar arasında bağlamı korur.
+- [codegraph](https://github.com/colbymchenry/codegraph) ★ 79k - Claude Code, Codex, Gemini, Cursor ve OpenCode için senkron kalan, önceden indekslenmiş kod bilgi grafiği.
+- [planning-with-files](https://github.com/OthmanAdi/planning-with-files) ★ 28k - Çökmelere ve uzun süren görevlere dayanıklı, dosya tabanlı planlar.
+
+### Skill'ler, subagent'lar ve plugin'ler
+
+- [wshobson/agents](https://github.com/wshobson/agents) ★ 43k - Claude Code, Codex, Cursor, OpenCode, Antigravity ve Copilot için plugin'ler, agent'lar, skill'ler ve komutlar.
+- [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) ★ 38k - Resmi ekiplerden ve topluluktan 1.000+ agent skill'i.
+- [ECC](https://ecc.tools) ([repo](https://github.com/affaan-m/ECC)) ★ 316k - Agent harness'ları için skill, bellek ve güvenlik eklentileri.
+- [agents-cli](https://github.com/google/agents-cli) ★ 6.5k - Google'dan, herhangi bir kodlama agent'ına AI agent'ları geliştirmeyi ve deploy etmeyi öğreten CLI ve skill'ler.
+
+### Güvenlik
+
+- [cc-safety-net](https://github.com/kenryu42/cc-safety-net) ★ 2.2k - Yıkıcı git ve dosya sistemi komutlarını agent çalıştırmadan önce engeller.
+
+### Standartlar
+
+- [AGENTS.md](https://agents.md) ([repo](https://github.com/agentsmd/agents.md)) ★ 26k - Herhangi bir kodlama agent'ına repo'nuzda nasıl çalışacağını anlatan düz markdown dosyası.
+- [Model Context Protocol](https://modelcontextprotocol.io) ([repo](https://github.com/modelcontextprotocol/servers)) ★ 92k - Agent'ları araçlara ve verilere bağlamanın standart yolu; referans sunucular.
+- [Agent Client Protocol](https://agentclientprotocol.com) ([repo](https://github.com/agentclientprotocol/agent-client-protocol)) ★ 4.8k - Zed ve JetBrains gibi editörlerin uyumlu herhangi bir agent'ı çalıştırmasını sağlar.
+
+## Adı değişen, birleşen veya sonlandırılanlar
+
+| Önceki | Şimdi | Ne zaman | Ayrıntılar |
+|---|---|---|---|
+| Cursor | Grok Build | 2026 | cursor.com'da "Cursor is now Grok Build" yazıyor ve Cursor'ın SpaceX'in bir parçası olduğu belirtiliyor. [Kaynak](https://cursor.com/) |
+| Windsurf | Devin Desktop | 2026 | windsurf.com, Devin Desktop'a yönlendiriyor; planlar ve fiyatlar aynı kaldı. [Kaynak](https://devin.ai/desktop) |
+| Continue | Cursor'a katıldı | 2026 | Repo salt okunur ve artık bakımı yapılmıyor. [Kaynak](https://github.com/continuedev/continue) |
+| Roo Code | Kapatıldı | 15 Mayıs 2026 | README, projeyi sürdüren Zoo Code'a ve Cline'a yönlendiriyor. [Kaynak](https://github.com/RooCodeInc/Roo-Code) |
+| Gemini CLI (ücretsiz ve Google One kullanıcıları) | Antigravity CLI | 18 Haziran 2026 | Ücretli katmanlar ve API anahtarları Gemini CLI ile çalışmaya devam ediyor. [Kaynak](https://geminicli.com/docs/resources/quota-and-pricing/) |
+| Kimi CLI (Python) | Kimi Code CLI | 2026 | Python sürümü arşivlendi. [Kaynak](https://github.com/MoonshotAI/kimi-cli) |
+| OpenHands CLI | Agent Canvas ve SDK | 2026 | Dokümantasyona göre CLI artık aktif olarak geliştirilmiyor. [Kaynak](https://docs.openhands.dev/) |
+| DeepSeek-Reasonix | Arşivlendi | 2026 | Repo arşivlendi. [Kaynak](https://github.com/esengine/DeepSeek-Reasonix) |
+| Plandex | Güncelleme yok | Ekim 2025'ten beri | Son commit Ekim 2025. [Kaynak](https://github.com/plandex-ai/plandex) |
+| Amazon Q Developer IDE eklentileri | Kiro (AWS'nin önerisi) | Destek 30 Nisan 2027'de sona eriyor | AWS, IDE eklentisi kullanıcılarını Kiro'ya yönlendiriyor. [Kaynak](https://aws.amazon.com/q/developer) |
+
+## Katkıda bulunma
+
+[`data/agents.json`](data/agents.json) veya [`data/tools.json`](data/tools.json) dosyasında bir girdi ekleyin ya da düzeltin ve resmi kaynağa bağlantı içeren bir pull request açın. README dosyaları bu dosyalardan üretilir; elle düzenlemeyin. Bkz. [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Lisans
+
+[CC0 1.0](LICENSE)

@@ -1,0 +1,380 @@
+{
+  "ui": {
+    "language": "日本語",
+    "tagline": "AI コーディングエージェントを並べて比較：ターミナル型、エディタ型、クラウド型のエージェントと、どのエージェントでも使えるツール。",
+    "factsLine": "情報は各エージェントの公式ドキュメントに基づき、{checked} に確認しました。スター数と最終更新日は毎日更新されます（前回：{refreshed}）。MCP ✓ は公式ドキュメントに MCP 対応の記載があること、— は記載がないことを示します。",
+    "contents": "目次",
+    "quickPicks": "目的別のおすすめ",
+    "terminal": "ターミナルエージェント",
+    "editor": "エディタ・デスクトップエージェント",
+    "cloud": "クラウドエージェント",
+    "install": "インストール",
+    "toolsTitle": "エージェントをまたいで使えるツール",
+    "changesTitle": "名称変更・統合・提供終了",
+    "contributing": "コントリビュート",
+    "license": "ライセンス",
+    "qpFree": "**無料・サブスクリプション不要：**{janus}（無料モデルのみ）、{junie}（無料の Junie Lite モデル、2026 年 12 月 31 日までの提供）、{antigravity}（無料プラン）、{zed}（自分のキーを使う場合は無料）。",
+    "qpByok": "**オープンソース・自分のキーを使用：**{opencode}、{goose}、{codewhale}、{cline}、{kilo}。",
+    "qpLocal": "**ローカルモデル：**{aider}、{goose}、{codewhale}、{cline}、{kilo}。",
+    "qpSubs": "**契約済みのサブスクリプションを使う：**{claude}（Claude）、{codex}（ChatGPT）、{copilot}（Copilot）、{kimi}（Kimi）、{qwen}（Qwen）。",
+    "qpAway": "**離席中も作業を続ける：**{claudeweb}、{codexcloud}、{copilotcloud}、{devin}、{jules}。",
+    "qpMany": "**複数のエージェントを同時に使う：**{manyLink} を参照。",
+    "thAgent": "エージェント",
+    "thStands": "特徴",
+    "thModels": "モデル",
+    "thMcp": "MCP",
+    "thPrice": "料金",
+    "thLicense": "ライセンス",
+    "thStars": "★",
+    "thUpdated": "更新",
+    "whereElse": "各エージェントのその他の実行環境",
+    "installIntro": "macOS と Linux 向けの公式ワンライナーです。Windows やその他の方法は、各エージェントのドキュメントへのリンクを参照してください。",
+    "installShow": "インストールコマンドを表示",
+    "noInstall": "公式サイトからダウンロード",
+    "thWas": "旧",
+    "thNow": "現在",
+    "thWhen": "時期",
+    "thDetails": "詳細",
+    "source": "出典",
+    "contribText": "{agentsFile} または {toolsFile} のエントリを追加・修正し、公式情報へのリンクを付けて pull request を送ってください。README はこれらのファイルから生成されるため、直接編集しないでください。詳しくは {contribFile} を参照してください。",
+    "translationNote": "この README は英語版 README の翻訳で、内容は英語版と同じです。",
+    "repoLink": "リポジトリ"
+  },
+  "agents": {
+    "Aider": {
+      "note": "コードベース全体をマップ化し、変更ごとに git へ自動コミットします。",
+      "models": "ローカルモデルを含むほぼすべての LLM",
+      "price": "無料、オープンソース",
+      "also": "IDE ウォッチモード、ブラウザ"
+    },
+    "Amp": {
+      "note": "スレッドごとに専用のクラウドマシン（orb）で実行できます。",
+      "models": "複数のラボのフロンティアモデル、または自分の ChatGPT・Claude サブスクリプション",
+      "price": "自分のサブスクリプションまたはキーで無料；Individual $20/月",
+      "also": "Web・デスクトップ・モバイルアプリ、クラウド orb"
+    },
+    "Antigravity CLI": {
+      "note": "Google のターミナルクライアント（`agy`）。Antigravity アプリと同じエンジンを使用。",
+      "models": "Gemini 4 と 3.x、Claude Sonnet 5.5 と Opus 5.5",
+      "price": "無料プラン；Google AI プランで上限拡大",
+      "also": "デスクトップアプリ、IDE 拡張機能、リモートエージェント"
+    },
+    "Auggie": {
+      "note": "Augment のコンテキストエンジンを使うターミナルエージェント。CI 向けの print モードあり。",
+      "models": "Claude、GPT、Gemini、Grok、DeepSeek、Kimi、GLM",
+      "price": "Standard $20/月；Business $100/月",
+      "also": "GitHub Actions"
+    },
+    "Claude Code": {
+      "note": "プラグイン、スキル、サブエージェント、フックに対応。AGENTS.md を読み込みます。",
+      "models": "Claude；CLI と IDE ではサードパーティプロバイダーも利用可",
+      "price": "Claude サブスクリプションまたは Anthropic Console アカウント",
+      "also": "VS Code、JetBrains、デスクトップ、Web、Slack"
+    },
+    "Codewhale": {
+      "note": "アカウント不要の Rust 製エージェント。作業をサブエージェントに分割します。",
+      "models": "50 のプロバイダールート経由で 105 モデル、ローカルランナーにも対応",
+      "price": "無料；キーまたはローカルモデルを用意",
+      "also": "ブラウザクライアント、デスクトップアプリ"
+    },
+    "Codex CLI": {
+      "note": "OpenAI のローカルエージェント。スキルと AGENTS.md に対応。",
+      "models": "OpenAI（ChatGPT プランまたは API キー経由）",
+      "price": "ChatGPT Plus、Pro、Business、Edu、Enterprise、または API キー",
+      "also": "IDE 拡張機能、デスクトップアプリ、Codex Web"
+    },
+    "Command Code": {
+      "note": "オープンモデル向けに設計され、ツール呼び出しの修復機能を備えています。",
+      "models": "Anthropic、OpenAI、Google、xAI、DeepSeek、Qwen、Kimi、GLM など",
+      "price": "$1/月から",
+      "also": "デスクトップアプリ、クラウドサンドボックス、IDE 拡張機能"
+    },
+    "Copilot CLI": {
+      "note": "GitHub のターミナルエージェント。AGENTS.md、CLAUDE.md、GEMINI.md を読み込みます。",
+      "models": "Copilot のモデル；自分の OpenAI、Azure、Anthropic、または互換エンドポイント",
+      "price": "Copilot サブスクリプション",
+      "also": "クラウドセッション、エディタ向け ACP"
+    },
+    "Crush": {
+      "note": "Charm によるシングルバイナリのエージェント。LSP に対応し、主要 OS すべてで動作。",
+      "models": "OpenAI または Anthropic 互換の任意の API",
+      "price": "自分のキーを使用",
+      "also": ""
+    },
+    "DeepSeek Harness": {
+      "note": "UI を含むすべてがプラグインで構成された開発者プレビュー。",
+      "models": "DeepSeek；その他の OpenAI 互換エンドポイント",
+      "price": "無料；DeepSeek API キーが必要",
+      "also": "デスクトップアプリ、Web UI"
+    },
+    "Droid": {
+      "note": "Factory のエージェント。バックグラウンド作業用に永続的なクラウドマシンを利用できます。",
+      "models": "複数のプロバイダー",
+      "price": "自分のモデルを使う場合は無料；Pro $20/月",
+      "also": "デスクトップ、Web、モバイル、Slack、Jira、CI"
+    },
+    "FuXi": {
+      "note": "単一の Go バイナリ。コストを考慮したルーティングとプロバイダーのフェイルオーバーに対応。",
+      "models": "FuXi が管理するモデル、または自分のキー",
+      "price": "アカウントが必要",
+      "also": ""
+    },
+    "Gemini CLI": {
+      "note": "2026 年 6 月 18 日以降、無料ユーザーと Google One ユーザーは Antigravity CLI に移行。",
+      "models": "Gemini",
+      "price": "有料の Google AI プランまたは API キー",
+      "also": "IDE 連携"
+    },
+    "goose": {
+      "note": "YAML レシピと 70 以上の MCP 拡張を備えた汎用エージェント。",
+      "models": "ローカルモデルを含む 85 以上のプロバイダー",
+      "price": "無料；モデルプロバイダーへの支払いのみ",
+      "also": "デスクトップアプリ、エディタ向け ACP"
+    },
+    "Grok CLI": {
+      "note": "xAI 製ではないコミュニティプロジェクト。スキル、サブエージェント、フックに対応。",
+      "models": "xAI Grok API",
+      "price": "無料；xAI API キーが必要",
+      "also": "Telegram からのリモート操作"
+    },
+    "Janus": {
+      "note": "pi ベース。各リクエストをその時点で利用可能な最適な無料モデルに振り分けます。",
+      "models": "OpenRouter、Gemini、Groq 経由の無料モデル",
+      "price": "無料",
+      "also": ""
+    },
+    "jcode": {
+      "note": "少ないメモリで多数のエージェントを並列実行する Rust 製ハーネス。",
+      "models": "Claude と GPT のモデル",
+      "price": "$10/月から、$40 分のクレジット付き",
+      "also": "デスクトップ版と iPhone 版のベータ、クラウドセッション"
+    },
+    "Junie CLI": {
+      "note": "セッションごとの料金を表示します。",
+      "models": "無料の Junie Lite、自分のキー、または JetBrains AI クレジット",
+      "price": "JetBrains アカウントで無料（2026 年 12 月 31 日までの提供）",
+      "also": "JetBrains IDE、GitHub Action、GitLab CI"
+    },
+    "Kimi Code CLI": {
+      "note": "アーカイブされた Python 版 Kimi CLI の後継。",
+      "models": "Kimi K3 と K3.1",
+      "price": "Kimi メンバーシップ",
+      "also": "デスクトップアプリ、VS Code、Web"
+    },
+    "Mistral Vibe": {
+      "note": "リスクのある操作の前に確認を求めます。",
+      "models": "Mistral；オフラインモデル",
+      "price": "Mistral のプランに含まれる（プランの上限あり）",
+      "also": "VS Code、Web、デスクトップ"
+    },
+    "Open Interpreter": {
+      "note": "低コストモデル向けに調整された Rust 製エージェント。他のエージェントのハーネスを再現できます。",
+      "models": "オープンモデル；任意の OpenAI 互換プロバイダー",
+      "price": "無料；自分のキーを使用",
+      "also": "エディタ向け ACP"
+    },
+    "OpenCode": {
+      "note": "プラグインとカスタムコマンドに対応したオープンソースのエージェント。",
+      "models": "/connect で多数のプロバイダーに接続",
+      "price": "無料；オプションで OpenCode Go $10/月",
+      "also": "デスクトップアプリ、Web"
+    },
+    "pi": {
+      "note": "最小構成のハーネス。サブエージェントとプランモードはあえて搭載していません。",
+      "models": "OpenAI、Anthropic、Google など",
+      "price": "無料；サブスクリプションまたは API キー",
+      "also": "SDK、RPC モード"
+    },
+    "Qwen Code": {
+      "note": "スキル、サブエージェント、フックに対応。",
+      "models": "Qwen、DeepSeek、MiniMax、Z.AI、Kimi、OpenRouter、カスタム",
+      "price": "Qwen Plus または Pro サブスクリプション、または API キー",
+      "also": "VS Code（ベータ）、Zed、JetBrains"
+    },
+    "Warp": {
+      "note": "エージェント CLI に加え、ローカルとクラウドのサブエージェントを利用可能。",
+      "models": "OpenAI、Anthropic、Google、xAI、オープンモデル；自分のキー",
+      "price": "自分のキーで無料プラン；有料プランあり",
+      "also": "Warp ターミナル、クラウドエージェント"
+    },
+    "Cline": {
+      "note": "すべての操作にユーザーの承認が必要です。",
+      "models": "Claude、GPT、Gemini、ローカル、任意の OpenAI 互換モデル",
+      "price": "無料；推論を従量課金するか自分のキーを使用；ClinePass $9.99/月",
+      "also": "VS Code、JetBrains、CLI、デスクトップ"
+    },
+    "Devin Desktop (formerly Windsurf)": {
+      "note": "ローカルとクラウドのエージェントをまとめて管理するコマンドセンター。",
+      "models": "複数のフロンティアモデルを組み合わせて使用",
+      "price": "無料；Pro $20/月",
+      "also": "JetBrains、CLI、Devin Cloud"
+    },
+    "Grok Build (formerly Cursor)": {
+      "note": "Cursor のエージェント。Cursor が SpaceX の一部になったことに伴い名称変更。",
+      "models": "OpenAI、Anthropic、Gemini、SpaceXAI、Cursor のモデル",
+      "price": "クレジット制のプラン",
+      "also": "ターミナル（`grok`）、クラウドエージェント、モバイル"
+    },
+    "Kilo Code": {
+      "note": "CLI は OpenCode のフォークです。",
+      "models": "500 以上のモデル、自分のキー、ローカルモデル",
+      "price": "プロバイダーの料金そのまま（上乗せなし）",
+      "also": "VS Code、JetBrains、CLI、デスクトップ、クラウド"
+    },
+    "Kiro": {
+      "note": "仕様駆動型：spec、steering、フックを 1 つの .kiro/ フォルダで管理。",
+      "models": "Claude、GPT、DeepSeek、Qwen、または Auto",
+      "price": "無料（50 クレジット）；Pro $20/月",
+      "also": "VS Code、CLI、Web、モバイル"
+    },
+    "Zed": {
+      "note": "複数のエージェントスレッドを並列実行できるネイティブエディタ。",
+      "models": "Zed ホストのモデル、自分のキー、サブスクリプション、ローカル",
+      "price": "自分のキーを使う場合は無料；Pro $10/月",
+      "also": "ACP 経由で外部エージェントを実行"
+    },
+    "Zoo Code": {
+      "note": "Roo Code をコミュニティが引き継いだもの。Code、Architect、Ask、Debug モードを搭載。",
+      "models": "Claude、GPT、Gemini、Kimi、GLM、Grok、MiniMax など",
+      "price": "記載なし",
+      "also": "VS Code"
+    },
+    "Devin": {
+      "note": "セッションごとに専用の VM で実行され、ノート PC を閉じても作業が続きます。",
+      "models": "複数のフロンティアモデルを組み合わせて使用",
+      "price": "Pro 以上に含まれる（$20/月）",
+      "also": "Slack、Teams、Linear、Jira"
+    },
+    "Jules": {
+      "note": "リポジトリをクラウド VM にクローンして動く非同期エージェント。",
+      "models": "Gemini",
+      "price": "無料枠は 1 日 15 タスク；Pro と Ultra あり",
+      "also": "GitHub issue のラベル"
+    },
+    "OpenHands": {
+      "note": "ローカル、Docker、VM、クラウドのバックエンドでエージェントを実行。",
+      "models": "任意の LLM；ACP エージェントも実行可能",
+      "price": "無料のオープンソース；無料のホスト版あり",
+      "also": "セルフホスト版 Agent Canvas、SDK"
+    },
+    "Claude Code on the web": {
+      "note": "クラウド VM 上で動き続ける Claude Code セッション。pull request も作成できます。",
+      "models": "Claude",
+      "price": "Pro、Max、Ultra、Team、Enterprise プラン；VM の追加料金なし",
+      "also": "ブラウザ、Claude モバイルアプリ、デスクトップ、`claude --cloud`"
+    },
+    "Codex cloud": {
+      "note": "クラウドのワークスペースで Codex のタスクを実行し、pull request をレビューします。",
+      "models": "OpenAI",
+      "price": "ChatGPT Plus、Pro、Business に含まれる",
+      "also": "ChatGPT の Web 版とデスクトップ版、モバイル、CLI、GitHub"
+    },
+    "Copilot cloud agent": {
+      "note": "リポジトリを調査し、クラウド環境で変更を加えて pull request を作成します。",
+      "models": "Copilot のモデル（プランによる）",
+      "price": "有料の Copilot プラン",
+      "also": "github.com、GitHub Mobile、VS Code、Copilot CLI"
+    },
+    "Grok Build cloud agents": {
+      "note": "旧 Cursor チームによるクラウドエージェントと自動化機能。",
+      "models": "Grok と Composer；サードパーティモデルは API 料金",
+      "price": "Premium プラン以上",
+      "also": "デスクトップアプリ、GitHub、GitLab、Slack、Linear"
+    },
+    "Kilo Cloud Agents": {
+      "note": "隔離された Linux コンテナで動作し、コミットとプッシュを代行できます。",
+      "models": "500 以上のモデル",
+      "price": "コンピュート $0.60/時間から、別途モデル使用料",
+      "also": "Web、`kilo cloud`、Webhook、スケジュール実行"
+    }
+  },
+  "tools": {
+    "cc-switch": "Claude Code、Codex、OpenCode、DeepSeek Harness などを 1 か所で管理するデスクトップアプリ。",
+    "Orca": "自分のサブスクリプションで複数のエージェント（Claude Code、Codex、Grok など）をまとめて実行。",
+    "Agent of Empires": "複数の Claude Code・OpenCode エージェントを TUI や Web（モバイル含む）から管理。",
+    "Vibe Kanban": "タスクを Claude Code、Codex などのエージェントに割り当てるカンバンボード。",
+    "Zeron": "Claude Code、Codex、Cursor、Devin などのエージェント向けのネイティブなコントロールプレーン。",
+    "claude_codex_bridge": "Codex、Claude、Gemini、Kimi、Qwen、Copilot、pi、OpenCode を組み合わせて使える、1 つの可視化されたワークスペース。",
+    "Agentrove": "Claude Code、Codex、Copilot、Cursor、Grok、OpenCode を実行できるセルフホスト型ワークスペース。",
+    "claude-mem": "エージェントの作業内容を記録・圧縮し、どのエージェントでもセッションをまたいでコンテキストを保持。",
+    "codegraph": "事前にインデックス化され常に同期されるコードのナレッジグラフ。Claude Code、Codex、Gemini、Cursor、OpenCode 向け。",
+    "planning-with-files": "クラッシュや長時間のタスクでも失われない、ファイルベースの計画。",
+    "wshobson/agents": "Claude Code、Codex、Cursor、OpenCode、Antigravity、Copilot 向けのプラグイン、エージェント、スキル、コマンド。",
+    "awesome-agent-skills": "公式チームとコミュニティによる 1,000 以上のエージェントスキル。",
+    "ECC": "エージェントハーネス向けのスキル、メモリ、セキュリティのアドオン。",
+    "agents-cli": "Google による CLI とスキル。任意のコーディングエージェントに AI エージェントの構築とデプロイの方法を教えます。",
+    "cc-safety-net": "破壊的な git コマンドやファイルシステムコマンドを、エージェントが実行する前にブロック。",
+    "AGENTS.md": "リポジトリでの作業方法をコーディングエージェントに伝える、プレーンな markdown ファイル。",
+    "Model Context Protocol": "エージェントをツールやデータに接続するための標準。リファレンスサーバーあり。",
+    "Agent Client Protocol": "Zed や JetBrains などのエディタから、対応する任意のエージェントを実行できるようにします。"
+  },
+  "groups": {
+    "Run several agents side by side": "複数のエージェントを並べて実行",
+    "Memory and codebase context": "メモリとコードベースのコンテキスト",
+    "Skills, subagents and plugins": "スキル、サブエージェント、プラグイン",
+    "Safety": "安全性",
+    "Standards": "標準"
+  },
+  "changes": {
+    "Cursor": {
+      "was": "Cursor",
+      "now": "Grok Build",
+      "when": "2026",
+      "detail": "cursor.com には「Cursor is now Grok Build」とあり、Cursor は SpaceX の一部であると記載されています。"
+    },
+    "Windsurf": {
+      "was": "Windsurf",
+      "now": "Devin Desktop",
+      "when": "2026",
+      "detail": "windsurf.com は Devin Desktop にリダイレクトされます。プランと料金は変わっていません。"
+    },
+    "Continue": {
+      "was": "Continue",
+      "now": "Cursor に合流",
+      "when": "2026",
+      "detail": "リポジトリは読み取り専用になり、メンテナンスされていません。"
+    },
+    "Roo Code": {
+      "was": "Roo Code",
+      "now": "提供終了",
+      "when": "2026 年 5 月 15 日",
+      "detail": "README では、プロジェクトを引き継いだ Zoo Code と Cline が案内されています。"
+    },
+    "Gemini CLI (unpaid and Google One users)": {
+      "was": "Gemini CLI（無料ユーザーと Google One ユーザー）",
+      "now": "Antigravity CLI",
+      "when": "2026 年 6 月 18 日",
+      "detail": "有料プランと API キーでは引き続き Gemini CLI を使えます。"
+    },
+    "Kimi CLI (Python)": {
+      "was": "Kimi CLI（Python）",
+      "now": "Kimi Code CLI",
+      "when": "2026",
+      "detail": "Python 版はアーカイブされています。"
+    },
+    "OpenHands CLI": {
+      "was": "OpenHands CLI",
+      "now": "Agent Canvas と SDK",
+      "when": "2026",
+      "detail": "ドキュメントによると、CLI は現在積極的にメンテナンスされていません。"
+    },
+    "DeepSeek-Reasonix": {
+      "was": "DeepSeek-Reasonix",
+      "now": "アーカイブ済み",
+      "when": "2026",
+      "detail": "リポジトリはアーカイブされています。"
+    },
+    "Plandex": {
+      "was": "Plandex",
+      "now": "更新なし",
+      "when": "2025 年 10 月以降",
+      "detail": "最後のコミットは 2025 年 10 月。"
+    },
+    "Amazon Q Developer IDE plugins": {
+      "was": "Amazon Q Developer IDE プラグイン",
+      "now": "Kiro（AWS が推奨）",
+      "when": "2027 年 4 月 30 日にサポート終了",
+      "detail": "AWS は IDE プラグインのユーザーに Kiro を案内しています。"
+    }
+  }
+}
