@@ -67,7 +67,7 @@
       "price": "Claude subscription or Anthropic Console account",
       "also": "VS Code, JetBrains, desktop, web, Slack",
       "note": "Plugins, skills, subagents and hooks; reads AGENTS.md.",
-      "stars": 157992,
+      "stars": 157994,
       "pushed": "2026-12-03",
       "archived": false,
       "install": "curl -fsSL https://claude.ai/install.sh | bash"
@@ -82,7 +82,7 @@
       "price": "Free; bring a key or a local model",
       "also": "Browser client, desktop app",
       "note": "Rust agent that needs no account and splits work across sub-agents.",
-      "stars": 41209,
+      "stars": 41210,
       "pushed": "2026-12-03",
       "archived": false,
       "install": "curl -fsSL https://codewhale.net/install.sh | sh"
@@ -97,7 +97,7 @@
       "price": "ChatGPT Plus, Pro, Business, Edu or Enterprise, or API key",
       "also": "IDE extension, desktop app, Codex Web",
       "note": "OpenAI's local agent; supports skills and AGENTS.md.",
-      "stars": 137244,
+      "stars": 137245,
       "pushed": "2026-12-03",
       "archived": false,
       "install": "npm install -g @openai/codex"
@@ -212,7 +212,7 @@
       "price": "Free; pay your model provider",
       "also": "Desktop app, ACP for editors",
       "note": "General-purpose agent with YAML recipes and 70+ MCP extensions.",
-      "stars": 57279,
+      "stars": 57280,
       "pushed": "2026-12-03",
       "archived": false,
       "install": "curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash"
@@ -328,7 +328,7 @@
       "price": "Free; optional OpenCode Go $10/mo",
       "also": "Desktop app, web",
       "note": "Open source agent with plugins and custom commands.",
-      "stars": 230849,
+      "stars": 230851,
       "pushed": "2026-12-03",
       "archived": false,
       "install": "curl -fsSL https://opencode.ai/v2/install | bash"
@@ -343,7 +343,7 @@
       "price": "Free; subscription or API key",
       "also": "SDK, RPC mode",
       "note": "Minimal harness; leaves out sub-agents and plan mode on purpose.",
-      "stars": 125461,
+      "stars": 125462,
       "pushed": "2026-12-03",
       "archived": false,
       "install": "curl -fsSL https://pi.dev/install.sh | sh"
@@ -456,7 +456,7 @@
       "price": "Free with your own keys; Pro $10/mo",
       "also": "Runs external agents over ACP",
       "note": "Native editor that runs several agent threads in parallel.",
-      "stars": 96305,
+      "stars": 96307,
       "pushed": "2026-12-03",
       "archived": false
     },

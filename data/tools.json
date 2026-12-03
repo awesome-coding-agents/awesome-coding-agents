@@ -8,7 +8,7 @@
           "repo": "farion1231/cc-switch",
           "url": "https://ccswitch.io",
           "desc": "Desktop app to manage Claude Code, Codex, OpenCode, DeepSeek Harness and more from one place.",
-          "stars": 158980,
+          "stars": 158981,
           "pushed": "2026-12-03",
           "archived": false
         },
@@ -17,7 +17,7 @@
           "repo": "stablyai/orca",
           "url": "https://orca.dev",
           "desc": "Runs a fleet of agents (Claude Code, Codex, Grok and others) on your own subscriptions.",
-          "stars": 153930,
+          "stars": 153940,
           "pushed": "2026-12-03",
           "archived": false
         },
@@ -34,7 +34,7 @@
           "repo": "BloopAI/vibe-kanban",
           "url": "https://www.vibekanban.com/",
           "desc": "Kanban board that hands tasks to Claude Code, Codex or other agents.",
-          "stars": 28906,
+          "stars": 28905,
           "pushed": "2026-12-01",
           "archived": false
         },
@@ -73,7 +73,7 @@
           "repo": "thedotmack/claude-mem",
           "url": "https://claude-mem.ai",
           "desc": "Keeps context across sessions for any agent by capturing and compressing what it did.",
-          "stars": 121558,
+          "stars": 121559,
           "pushed": "2026-12-03",
           "archived": false
         },
@@ -102,7 +102,7 @@
           "name": "wshobson/agents",
           "repo": "wshobson/agents",
           "desc": "Plugins, agents, skills and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity and Copilot.",
-          "stars": 43184,
+          "stars": 43185,
           "pushed": "2026-12-02",
           "archived": false
         },
@@ -110,7 +110,7 @@
           "name": "awesome-agent-skills",
           "repo": "VoltAgent/awesome-agent-skills",
           "desc": "1,000+ agent skills from official teams and the community.",
-          "stars": 37754,
+          "stars": 37755,
           "pushed": "2026-11-29",
           "archived": false
         },
@@ -119,7 +119,7 @@
           "repo": "affaan-m/ECC",
           "url": "https://ecc.tools",
           "desc": "Skills, memory and security add-ons for agent harnesses.",
-          "stars": 315788,
+          "stars": 315794,
           "pushed": "2026-12-01",
           "archived": false
         },
