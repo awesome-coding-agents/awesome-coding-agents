@@ -315,6 +315,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [Zeron](https://zeron.sh) ([repo](https://github.com/zeronsh/zeron)) ★ 3.9k - Native control plane for Claude Code, Codex, Cursor, Devin and other agents.
 - [claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) ★ 3.6k - One visible workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Copilot, pi and OpenCode.
 - [Agentrove](https://github.com/Mng-dev-ai/agentrove) ★ 349 - Self-hosted workspace to run Claude Code, Codex, Copilot, Cursor, Grok and OpenCode.
+- [Orkas](https://orkas.ai/docs/?source=gh_codingchart) ([repo](https://github.com/Orkas-AI/Orkas)) - Local desktop workspace for coordinating Claude Code, Codex and OpenCode on shared project files.
 
 ### Memory and codebase context
 

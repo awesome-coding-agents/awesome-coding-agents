@@ -62,6 +62,12 @@
           "stars": 349,
           "pushed": "2026-12-04",
           "archived": false
+        },
+        {
+          "name": "Orkas",
+          "repo": "Orkas-AI/Orkas",
+          "url": "https://orkas.ai/docs/?source=gh_codingchart",
+          "desc": "Local desktop workspace for coordinating Claude Code, Codex and OpenCode on shared project files."
         }
       ]
     },
