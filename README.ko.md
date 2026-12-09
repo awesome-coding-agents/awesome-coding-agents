@@ -65,6 +65,7 @@
 | [OpenCode](https://opencode.ai/docs)                                                | 플러그인과 사용자 정의 명령을 지원하는 오픈 소스 에이전트.                               | /connect로 여러 제공자 연결                                         |  ✓  | 무료; 선택형 OpenCode Go 월 $10                             | MIT         |                 [232k](https://github.com/anomalyco/opencode) | 2026-12-08 |
 | [pi](https://github.com/earendil-works/pi)                                          | 최소한의 하네스; 서브에이전트와 plan 모드를 의도적으로 넣지 않았습니다.                      | OpenAI, Anthropic, Google 등                                 |  —  | 무료; 구독 또는 API 키                                       | MIT         |                                                          126k | 2026-12-08 |
 | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview)              | 스킬, 서브에이전트, 훅 지원.                                               | Qwen, DeepSeek, MiniMax, Z.AI, Kimi, OpenRouter, 사용자 정의     |  ✓  | Qwen Plus 또는 Pro 구독, 또는 API 키                         | Apache-2.0  |                    [31k](https://github.com/QwenLM/qwen-code) | 2026-12-08 |
+| [ucode](https://github.com/omdixit23/ucode-agent)                                   | 키나 계정이 필요 없으며, 만든 앱을 직접 열고 클릭해 확인합니다.                           | 키가 필요 없는 내장 서비스, 또는 Ollama 등 OpenAI 호환 서버                   |  ✓  | 무료                                                    | AGPL-3.0    |                                                             2 | 2026-12-07 |
 | [Warp](https://warp.dev/agent-cli)                                                  | 에이전트 CLI와 로컬 및 클라우드 서브에이전트.                                     | OpenAI, Anthropic, Google, xAI, 오픈 모델; 자체 키                 |  ✓  | 자체 키 사용 시 무료 플랜; 유료 플랜                                | AGPL-3.0    |                     [66k](https://github.com/warpdotdev/warp) | 2026-12-08 |
 
 <details>
@@ -296,6 +297,12 @@ curl -fsSL https://pi.dev/install.sh | sh
 
 ```sh
 curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash
+```
+
+**ucode**
+
+```sh
+npm install -g @omdixit23/ucode
 ```
 
 **Warp**

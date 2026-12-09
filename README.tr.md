@@ -65,6 +65,7 @@ Bu README, İngilizce README'nin çevirisidir; içerdiği bilgiler İngilizce s�
 | [OpenCode](https://opencode.ai/docs)                                                | Plugin'ler ve özel komutlar sunan açık kaynak agent.                                                     | /connect ile birçok sağlayıcı                                                    |  ✓  | Ücretsiz; isteğe bağlı OpenCode Go $10/ay                           | MIT         |                 [232k](https://github.com/anomalyco/opencode) | 2026-12-08 |
 | [pi](https://github.com/earendil-works/pi)                                          | Minimal harness; sub-agent'ları ve plan modunu bilerek içermez.                                          | OpenAI, Anthropic, Google ve diğerleri                                           |  —  | Ücretsiz; abonelik veya API anahtarı                                | MIT         |                                                          126k | 2026-12-08 |
 | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview)              | Skill'ler, sub-agent'lar ve hook'lar.                                                                    | Qwen, DeepSeek, MiniMax, Z.AI, Kimi, OpenRouter, özel                            |  ✓  | Qwen Plus veya Pro aboneliği ya da API anahtarı                     | Apache-2.0  |                    [31k](https://github.com/QwenLM/qwen-code) | 2026-12-08 |
+| [ucode](https://github.com/omdixit23/ucode-agent)                                   | Anahtar veya hesap gerekmez; yaptığı uygulamayı açıp tıklayarak kontrol eder.                            | Anahtarsız yerleşik hizmet ya da Ollama ve diğer OpenAI uyumlu sunucular         |  ✓  | Ücretsiz                                                            | AGPL-3.0    |                                                             2 | 2026-12-07 |
 | [Warp](https://warp.dev/agent-cli)                                                  | Agent CLI'ı ile yerel ve bulut sub-agent'ları.                                                           | OpenAI, Anthropic, Google, xAI, açık modeller; kendi anahtarlarınız              |  ✓  | Kendi anahtarınızla ücretsiz plan; ücretli planlar                  | AGPL-3.0    |                     [66k](https://github.com/warpdotdev/warp) | 2026-12-08 |
 
 <details>
@@ -296,6 +297,12 @@ curl -fsSL https://pi.dev/install.sh | sh
 
 ```sh
 curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash
+```
+
+**ucode**
+
+```sh
+npm install -g @omdixit23/ucode
 ```
 
 **Warp**

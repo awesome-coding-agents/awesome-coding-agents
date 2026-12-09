@@ -63,6 +63,7 @@ Facts come from each agent's official docs and were checked on 2026-12-03. Stars
 | [OpenCode](https://opencode.ai/docs)                                                | Open source agent with plugins and custom commands.                              | Many providers via /connect                                                   |  ✓  | Free; optional OpenCode Go $10/mo                          | MIT         |                 [232k](https://github.com/anomalyco/opencode) | 2026-12-08 |
 | [pi](https://github.com/earendil-works/pi)                                          | Minimal harness; leaves out sub-agents and plan mode on purpose.                 | OpenAI, Anthropic, Google and more                                            |  —  | Free; subscription or API key                              | MIT         |                                                          126k | 2026-12-08 |
 | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview)              | Skills, sub-agents and hooks.                                                    | Qwen, DeepSeek, MiniMax, Z.AI, Kimi, OpenRouter, custom                       |  ✓  | Qwen Plus or Pro subscription, or API key                  | Apache-2.0  |                    [31k](https://github.com/QwenLM/qwen-code) | 2026-12-08 |
+| [ucode](https://github.com/omdixit23/ucode-agent)                                   | Needs no key or account; opens and clicks the app it built to check it.          | No-key built-in service, or Ollama and other OpenAI-compatible servers        |  ✓  | Free                                                       | AGPL-3.0    |                                                             2 | 2026-12-07 |
 | [Warp](https://warp.dev/agent-cli)                                                  | Agent CLI plus local and cloud sub-agents.                                       | OpenAI, Anthropic, Google, xAI, open models; your own keys                    |  ✓  | Free plan with your own key; paid plans                    | AGPL-3.0    |                     [66k](https://github.com/warpdotdev/warp) | 2026-12-08 |
 
 <details>
@@ -294,6 +295,12 @@ curl -fsSL https://pi.dev/install.sh | sh
 
 ```sh
 curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash
+```
+
+**ucode**
+
+```sh
+npm install -g @omdixit23/ucode
 ```
 
 **Warp**

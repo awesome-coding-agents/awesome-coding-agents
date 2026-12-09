@@ -65,6 +65,7 @@
 | [OpenCode](https://opencode.ai/docs)                                                | 开源智能体，支持插件和自定义命令。                                         | 通过 /connect 接入多个提供商                                  |  ✓  | 免费；可选 OpenCode Go $10/月                             | MIT         |                 [232k](https://github.com/anomalyco/opencode) | 2026-12-08 |
 | [pi](https://github.com/earendil-works/pi)                                          | 极简 harness；有意不提供子智能体和计划模式。                                | OpenAI、Anthropic、Google 等                            |  —  | 免费；订阅或 API 密钥                                       | MIT         |                                                          126k | 2026-12-08 |
 | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview)              | 支持技能、子智能体和 hooks。                                         | Qwen、DeepSeek、MiniMax、Z.AI、Kimi、OpenRouter、自定义       |  ✓  | Qwen Plus 或 Pro 订阅，或 API 密钥                         | Apache-2.0  |                    [31k](https://github.com/QwenLM/qwen-code) | 2026-12-08 |
+| [ucode](https://github.com/omdixit23/ucode-agent)                                   | 无需密钥或账号；会打开并点击自己做好的应用来检查。                                 | 无需密钥的内置服务，或 Ollama 等 OpenAI 兼容服务器                    |  ✓  | 免费                                                  | AGPL-3.0    |                                                             2 | 2026-12-07 |
 | [Warp](https://warp.dev/agent-cli)                                                  | 智能体 CLI，外加本地和云端子智能体。                                      | OpenAI、Anthropic、Google、xAI、开放模型；自己的密钥               |  ✓  | 使用自己的密钥可用免费套餐；另有付费套餐                                | AGPL-3.0    |                     [66k](https://github.com/warpdotdev/warp) | 2026-12-08 |
 
 <details>
@@ -296,6 +297,12 @@ curl -fsSL https://pi.dev/install.sh | sh
 
 ```sh
 curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash
+```
+
+**ucode**
+
+```sh
+npm install -g @omdixit23/ucode
 ```
 
 **Warp**
