@@ -65,6 +65,7 @@
 | [OpenCode](https://opencode.ai/docs)                                                | プラグインとカスタムコマンドに対応したオープンソースのエージェント。                              | /connect で多数のプロバイダーに接続                                |  ✓  | 無料；オプションで OpenCode Go $10/月                         | MIT         |                 [232k](https://github.com/anomalyco/opencode) | 2026-12-08 |
 | [pi](https://github.com/earendil-works/pi)                                          | 最小構成のハーネス。サブエージェントとプランモードはあえて搭載していません。                          | OpenAI、Anthropic、Google など                            |  —  | 無料；サブスクリプションまたは API キー                              | MIT         |                                                          126k | 2026-12-08 |
 | [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/overview)              | スキル、サブエージェント、フックに対応。                                            | Qwen、DeepSeek、MiniMax、Z.AI、Kimi、OpenRouter、カスタム       |  ✓  | Qwen Plus または Pro サブスクリプション、または API キー              | Apache-2.0  |                    [31k](https://github.com/QwenLM/qwen-code) | 2026-12-08 |
+| [ucode](https://github.com/omdixit23/ucode-agent)                                   | キーもアカウントも不要。作ったアプリを開いてクリックし、自分で確認します。                           | キー不要の内蔵サービス、または Ollama などの OpenAI 互換サーバー              |  ✓  | 無料                                                  | AGPL-3.0    |                                                             2 | 2026-12-07 |
 | [Warp](https://warp.dev/agent-cli)                                                  | エージェント CLI に加え、ローカルとクラウドのサブエージェントを利用可能。                         | OpenAI、Anthropic、Google、xAI、オープンモデル；自分のキー             |  ✓  | 自分のキーで無料プラン；有料プランあり                                 | AGPL-3.0    |                     [66k](https://github.com/warpdotdev/warp) | 2026-12-08 |
 
 <details>
@@ -296,6 +297,12 @@ curl -fsSL https://pi.dev/install.sh | sh
 
 ```sh
 curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash
+```
+
+**ucode**
+
+```sh
+npm install -g @omdixit23/ucode
 ```
 
 **Warp**

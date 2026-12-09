@@ -194,6 +194,12 @@
       "price": "Suscripción Qwen Plus o Pro, o clave de API",
       "also": "VS Code (beta), Zed, JetBrains"
     },
+    "ucode": {
+      "note": "No necesita clave ni cuenta; abre y prueba la app que creó para comprobarla.",
+      "models": "Servicio integrado sin clave, u Ollama y otros servidores compatibles con OpenAI",
+      "price": "Gratis",
+      "also": ""
+    },
     "Warp": {
       "note": "CLI de agente más subagentes locales y en la nube.",
       "models": "OpenAI, Anthropic, Google, xAI, modelos abiertos; tus propias claves",

@@ -194,6 +194,12 @@
       "price": "Qwen Plus 或 Pro 订阅，或 API 密钥",
       "also": "VS Code（测试版）、Zed、JetBrains"
     },
+    "ucode": {
+      "note": "无需密钥或账号；会打开并点击自己做好的应用来检查。",
+      "models": "无需密钥的内置服务，或 Ollama 等 OpenAI 兼容服务器",
+      "price": "免费",
+      "also": ""
+    },
     "Warp": {
       "note": "智能体 CLI，外加本地和云端子智能体。",
       "models": "OpenAI、Anthropic、Google、xAI、开放模型；自己的密钥",

@@ -364,6 +364,21 @@
       "install": "curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash"
     },
     {
+      "name": "ucode",
+      "url": "https://github.com/omdixit23/ucode-agent",
+      "repo": "omdixit23/ucode-agent",
+      "license": "AGPL-3.0",
+      "models": "No-key built-in service, or Ollama and other OpenAI-compatible servers",
+      "mcp": true,
+      "price": "Free",
+      "also": "",
+      "note": "Needs no key or account; opens and clicks the app it built to check it.",
+      "stars": 2,
+      "pushed": "2026-12-07",
+      "archived": false,
+      "install": "npm install -g @omdixit23/ucode"
+    },
+    {
       "name": "Warp",
       "url": "https://warp.dev/agent-cli",
       "repo": "warpdotdev/warp",

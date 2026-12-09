@@ -194,6 +194,12 @@
       "price": "Qwen Plus または Pro サブスクリプション、または API キー",
       "also": "VS Code（ベータ）、Zed、JetBrains"
     },
+    "ucode": {
+      "note": "キーもアカウントも不要。作ったアプリを開いてクリックし、自分で確認します。",
+      "models": "キー不要の内蔵サービス、または Ollama などの OpenAI 互換サーバー",
+      "price": "無料",
+      "also": ""
+    },
     "Warp": {
       "note": "エージェント CLI に加え、ローカルとクラウドのサブエージェントを利用可能。",
       "models": "OpenAI、Anthropic、Google、xAI、オープンモデル；自分のキー",

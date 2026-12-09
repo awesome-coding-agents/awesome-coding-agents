@@ -194,6 +194,12 @@
       "price": "Qwen Plus veya Pro aboneliği ya da API anahtarı",
       "also": "VS Code (beta), Zed, JetBrains"
     },
+    "ucode": {
+      "note": "Anahtar veya hesap gerekmez; yaptığı uygulamayı açıp tıklayarak kontrol eder.",
+      "models": "Anahtarsız yerleşik hizmet ya da Ollama ve diğer OpenAI uyumlu sunucular",
+      "price": "Ücretsiz",
+      "also": ""
+    },
     "Warp": {
       "note": "Agent CLI'ı ile yerel ve bulut sub-agent'ları.",
       "models": "OpenAI, Anthropic, Google, xAI, açık modeller; kendi anahtarlarınız",
