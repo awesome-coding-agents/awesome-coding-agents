@@ -62,6 +62,15 @@
           "stars": 351,
           "pushed": "2026-12-08",
           "archived": false
+        },
+        {
+          "name": "ProPR",
+          "repo": "integry/propr",
+          "url": "https://propr.dev/",
+          "desc": "Self-hosted software factory that runs coding agents in parallel with Docker and Git worktree isolation and turns GitHub issues into reviewable pull requests.",
+          "stars": 52,
+          "pushed": "2026-12-09",
+          "archived": false
         }
       ]
     },
