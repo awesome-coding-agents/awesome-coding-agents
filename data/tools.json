@@ -62,6 +62,11 @@
           "stars": 352,
           "pushed": "2026-12-11",
           "archived": false
+        },
+        {
+          "name": "Meldom",
+          "url": "https://meldom.com",
+          "desc": "Paid, closed-source desktop app for macOS and Windows that runs Claude Code, Codex, OpenCode and ACP agents in parallel chats, each in its own isolated workspace."
         }
       ]
     },
