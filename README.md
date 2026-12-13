@@ -328,6 +328,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) ★ 38k - Over 1,000 agent skills from official teams and the community.
 - [ECC](https://ecc.tools) ([repo](https://github.com/affaan-m/ECC)) ★ 322k - Skills, memory and security add-ons for agent harnesses.
 - [agents-cli](https://github.com/google/agents-cli) ★ 6.6k - CLI and skills from Google that teach any coding agent to build and deploy AI agents.
+- [/call-me](https://callmemcp.com/?utm_source=gh-awesome-coding-agents-awesome-coding-agents) ([repo](https://github.com/radres/call-me)) ★ 50 - Plugin and skill that let Claude Code, Codex, Gemini CLI, Cursor and other MCP clients ring or text your own phone for a decision or approval.
 
 ### Safety
 
