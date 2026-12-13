@@ -330,6 +330,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) ★ 38k - 来自官方团队和社区的 1,000 多个智能体技能。
 - [ECC](https://ecc.tools) ([仓库](https://github.com/affaan-m/ECC)) ★ 322k - 为智能体 harness 提供技能、记忆和安全扩展。
 - [agents-cli](https://github.com/google/agents-cli) ★ 6.6k - Google 推出的 CLI 和技能，教任何编程智能体构建和部署 AI 智能体。
+- [/call-me](https://callmemcp.com/?utm_source=gh-awesome-coding-agents-awesome-coding-agents) ([仓库](https://github.com/radres/call-me)) ★ 50 - Plugin and skill that let Claude Code, Codex, Gemini CLI, Cursor and other MCP clients ring or text your own phone for a decision or approval.
 
 ### 安全
 

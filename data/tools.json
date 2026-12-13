@@ -130,6 +130,15 @@
           "stars": 6579,
           "pushed": "2026-12-09",
           "archived": false
+        },
+        {
+          "name": "/call-me",
+          "repo": "radres/call-me",
+          "url": "https://callmemcp.com/?utm_source=gh-awesome-coding-agents-awesome-coding-agents",
+          "desc": "Plugin and skill that let Claude Code, Codex, Gemini CLI, Cursor and other MCP clients ring or text your own phone for a decision or approval.",
+          "stars": 50,
+          "pushed": "2026-12-13",
+          "archived": false
         }
       ]
     },

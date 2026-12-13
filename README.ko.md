@@ -330,6 +330,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) ★ 38k - 공식 팀과 커뮤니티가 만든 1,000개 이상의 에이전트 스킬.
 - [ECC](https://ecc.tools) ([저장소](https://github.com/affaan-m/ECC)) ★ 322k - 에이전트 하네스용 스킬, 메모리, 보안 애드온.
 - [agents-cli](https://github.com/google/agents-cli) ★ 6.6k - 모든 코딩 에이전트가 AI 에이전트를 만들고 배포하도록 가르치는 Google의 CLI와 스킬.
+- [/call-me](https://callmemcp.com/?utm_source=gh-awesome-coding-agents-awesome-coding-agents) ([저장소](https://github.com/radres/call-me)) ★ 50 - Plugin and skill that let Claude Code, Codex, Gemini CLI, Cursor and other MCP clients ring or text your own phone for a decision or approval.
 
 ### 안전
 
