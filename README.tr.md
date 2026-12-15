@@ -317,6 +317,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [Zeron](https://zeron.sh) ([repo](https://github.com/zeronsh/zeron)) ★ 4.0k - Claude Code, Codex, Cursor, Devin ve diğer agent'lar için native kontrol düzlemi.
 - [claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) ★ 3.7k - Codex, Claude, Gemini, Kimi, Qwen, Copilot, pi ve OpenCode'u bir arada kullanmak için tek, görünür bir çalışma alanı.
 - [Agentrove](https://github.com/Mng-dev-ai/agentrove) ★ 352 - Claude Code, Codex, Copilot, Cursor, Grok ve OpenCode çalıştırmak için self-hosted çalışma alanı.
+- [Muxflow](https://gal064.github.io/muxflow/) ([repo](https://github.com/gal064/muxflow)) - Open-source tmux workspace for Claude Code, Codex and Pi on local and SSH hosts, with desktop and mobile notifications.
 
 ### Bellek ve kod tabanı bağlamı
 

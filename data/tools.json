@@ -62,6 +62,12 @@
           "stars": 352,
           "pushed": "2026-12-14",
           "archived": false
+        },
+        {
+          "name": "Muxflow",
+          "repo": "gal064/muxflow",
+          "url": "https://gal064.github.io/muxflow/",
+          "desc": "Open-source tmux workspace for Claude Code, Codex and Pi on local and SSH hosts, with desktop and mobile notifications."
         }
       ]
     },
