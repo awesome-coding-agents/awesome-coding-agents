@@ -54,6 +54,7 @@ Este README es una traducción del README en inglés; los datos son los mismos q
 | [Droid](https://docs.factory.com/)                                                  | El agente de Factory, con máquinas persistentes en la nube para trabajo en segundo plano.               | Varios proveedores                                                                      |  ✓  | Gratis con tus propios modelos; Pro $20/mes                                  | Closed      |                                                             — | —           |
 | [FuXi](https://github.com/fuxicodex/Fuxi)                                           | Un solo binario en Go con enrutamiento según el costo y conmutación por error entre proveedores.        | Modelos gestionados por FuXi o tus propias claves                                       |  ✓  | Requiere cuenta                                                              | Closed      |                                                          3.2k | 2026-11-24  |
 | [Gemini CLI](https://geminicli.com/)                                                | Reemplazado por Antigravity CLI para usuarios sin pago y de Google One desde el 18 de junio de 2026.    | Gemini                                                                                  |  ✓  | Planes de pago de Google AI o clave de API                                   | Apache-2.0  |           [110k](https://github.com/google-gemini/gemini-cli) | 2026-12-14  |
+| [Gonka Code](https://github.com/mustafa8907-png/gonka-code)                         | Coding agent powered by the Gonka decentralized GPU network.                                            | Gonka brokers (BYOK), Anthropic, OpenAI, Gemini, any OpenAI-compatible API              |  —  | Free; pay your model provider                                                | MIT         |                                                             1 | 2026-12-15  |
 | [goose](https://goose-docs.ai/)                                                     | Agente de propósito general con recetas en YAML y más de 70 extensiones MCP.                            | Más de 85 proveedores, incluidos modelos locales                                        |  ✓  | Gratis; pagas a tu proveedor de modelos                                      | Apache-2.0  |                    [58k](https://github.com/aaif-goose/goose) | 2026-12-14  |
 | [Grok CLI](https://github.com/superagent-ai/grok-cli)                               | Proyecto de la comunidad, no creado por xAI; skills, subagentes y hooks.                                | API de xAI Grok                                                                         |  ✓  | Gratis; clave de API de xAI                                                  | MIT         |                                                          3.5k | 2026-07-06  |
 | [Janus](https://github.com/janus-sh/Janus)                                          | Basado en pi; envía cada solicitud al mejor modelo gratuito disponible en ese momento.                  | Modelos gratuitos a través de OpenRouter, Gemini y Groq                                 |  —  | Gratis                                                                       | MIT         |                                                          6.6k | 2026-11-26  |
@@ -84,6 +85,7 @@ Este README es una traducción del README en inglés; los datos son los mismos q
 | DeepSeek Harness | App de escritorio, interfaz web                               |
 | Droid            | Escritorio, web, móvil, Slack, Jira, CI                       |
 | Gemini CLI       | Integración con IDE                                           |
+| Gonka Code       | Also ships gonka-cli (stdin/stdout)                           |
 | goose            | App de escritorio, ACP para editores                          |
 | Grok CLI         | Control remoto por Telegram                                   |
 | jcode            | Betas de escritorio y iPhone, sesiones en la nube             |
@@ -212,6 +214,12 @@ curl -fsSL https://downloads.fuxicode.com/bootstrap.sh | bash
 
 ```sh
 npm install -g @google/gemini-cli
+```
+
+**Gonka Code**
+
+```sh
+npm install -g @gonkacode/gonka-code
 ```
 
 **goose**

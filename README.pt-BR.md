@@ -54,6 +54,7 @@ Este README é uma tradução do README em inglês; as informações são as mes
 | [Droid](https://docs.factory.com/)                                                  | O agente da Factory, com máquinas persistentes na nuvem para trabalho em segundo plano.                | Vários provedores                                                                           |  ✓  | Grátis com seus próprios modelos; Pro $20/mês                      | Closed      |                                                             — | —          |
 | [FuXi](https://github.com/fuxicodex/Fuxi)                                           | Um único binário em Go com roteamento baseado em custo e failover entre provedores.                    | Modelos gerenciados pelo FuXi ou suas próprias chaves                                       |  ✓  | Requer conta                                                       | Closed      |                                                          3.2k | 2026-11-24 |
 | [Gemini CLI](https://geminicli.com/)                                                | Substituído pelo Antigravity CLI para usuários não pagantes e do Google One desde 18 de junho de 2026. | Gemini                                                                                      |  ✓  | Planos pagos do Google AI ou chave de API                          | Apache-2.0  |           [110k](https://github.com/google-gemini/gemini-cli) | 2026-12-14 |
+| [Gonka Code](https://github.com/mustafa8907-png/gonka-code)                         | Coding agent powered by the Gonka decentralized GPU network.                                           | Gonka brokers (BYOK), Anthropic, OpenAI, Gemini, any OpenAI-compatible API                  |  —  | Free; pay your model provider                                      | MIT         |                                                             1 | 2026-12-15 |
 | [goose](https://goose-docs.ai/)                                                     | Agente de uso geral com receitas em YAML e mais de 70 extensões MCP.                                   | Mais de 85 provedores, incluindo modelos locais                                             |  ✓  | Grátis; você paga o provedor do modelo                             | Apache-2.0  |                    [58k](https://github.com/aaif-goose/goose) | 2026-12-14 |
 | [Grok CLI](https://github.com/superagent-ai/grok-cli)                               | Projeto da comunidade, não feito pela xAI; skills, subagentes e hooks.                                 | API do xAI Grok                                                                             |  ✓  | Grátis; chave de API da xAI                                        | MIT         |                                                          3.5k | 2026-07-06 |
 | [Janus](https://github.com/janus-sh/Janus)                                          | Baseado no pi; envia cada requisição ao melhor modelo gratuito disponível no momento.                  | Modelos gratuitos via OpenRouter, Gemini e Groq                                             |  —  | Grátis                                                             | MIT         |                                                          6.6k | 2026-11-26 |
@@ -84,6 +85,7 @@ Este README é uma tradução do README em inglês; as informações são as mes
 | DeepSeek Harness | App desktop, interface web                          |
 | Droid            | Desktop, web, mobile, Slack, Jira, CI               |
 | Gemini CLI       | Integração com IDE                                  |
+| Gonka Code       | Also ships gonka-cli (stdin/stdout)                 |
 | goose            | App desktop, ACP para editores                      |
 | Grok CLI         | Controle remoto pelo Telegram                       |
 | jcode            | Betas para desktop e iPhone, sessões na nuvem       |
@@ -212,6 +214,12 @@ curl -fsSL https://downloads.fuxicode.com/bootstrap.sh | bash
 
 ```sh
 npm install -g @google/gemini-cli
+```
+
+**Gonka Code**
+
+```sh
+npm install -g @gonkacode/gonka-code
 ```
 
 **goose**
