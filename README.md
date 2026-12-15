@@ -52,6 +52,7 @@ Facts come from each agent's official docs and were checked on 2026-12-03. Stars
 | [Droid](https://docs.factory.com/)                                                  | Factory's agent, with persistent cloud machines for background work.             | Multiple providers                                                            |  ✓  | Free with your own models; Pro $20/mo                      | Closed      |                                                             — | —          |
 | [FuXi](https://github.com/fuxicodex/Fuxi)                                           | Single Go binary with cost-aware routing and provider failover.                  | FuXi-managed models or your own keys                                          |  ✓  | Account required                                           | Closed      |                                                          3.2k | 2026-11-24 |
 | [Gemini CLI](https://geminicli.com/)                                                | Replaced by Antigravity CLI for unpaid and Google One users since June 18, 2026. | Gemini                                                                        |  ✓  | Paid Google AI plans or API key                            | Apache-2.0  |           [110k](https://github.com/google-gemini/gemini-cli) | 2026-12-14 |
+| [Gonka Code](https://github.com/mustafa8907-png/gonka-code)                         | Coding agent powered by the Gonka decentralized GPU network.                     | Gonka brokers (BYOK), Anthropic, OpenAI, Gemini, any OpenAI-compatible API    |  —  | Free; pay your model provider                              | MIT         |                                                             1 | 2026-12-15 |
 | [goose](https://goose-docs.ai/)                                                     | General-purpose agent with YAML recipes and 70+ MCP extensions.                  | 85+ providers, including local models                                         |  ✓  | Free; pay your model provider                              | Apache-2.0  |                    [58k](https://github.com/aaif-goose/goose) | 2026-12-14 |
 | [Grok CLI](https://github.com/superagent-ai/grok-cli)                               | Community project, not made by xAI; skills, sub-agents and hooks.                | xAI Grok API                                                                  |  ✓  | Free; xAI API key                                          | MIT         |                                                          3.5k | 2026-07-06 |
 | [Janus](https://github.com/janus-sh/Janus)                                          | Built on pi; routes each request to the best free model that is up right now.    | Free models via OpenRouter, Gemini and Groq                                   |  —  | Free                                                       | MIT         |                                                          6.6k | 2026-11-26 |
@@ -82,6 +83,7 @@ Facts come from each agent's official docs and were checked on 2026-12-03. Stars
 | DeepSeek Harness | Desktop app, web UI                          |
 | Droid            | Desktop, web, mobile, Slack, Jira, CI        |
 | Gemini CLI       | IDE integration                              |
+| Gonka Code       | Also ships gonka-cli (stdin/stdout)          |
 | goose            | Desktop app, ACP for editors                 |
 | Grok CLI         | Telegram remote control                      |
 | jcode            | Desktop and iPhone betas, cloud sessions     |
@@ -210,6 +212,12 @@ curl -fsSL https://downloads.fuxicode.com/bootstrap.sh | bash
 
 ```sh
 npm install -g @google/gemini-cli
+```
+
+**Gonka Code**
+
+```sh
+npm install -g @gonkacode/gonka-code
 ```
 
 **goose**

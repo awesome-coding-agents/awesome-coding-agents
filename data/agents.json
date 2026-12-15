@@ -203,6 +203,21 @@
       "install": "npm install -g @google/gemini-cli"
     },
     {
+      "name": "Gonka Code",
+      "url": "https://github.com/mustafa8907-png/gonka-code",
+      "repo": "mustafa8907-png/gonka-code",
+      "license": "MIT",
+      "models": "Gonka brokers (BYOK), Anthropic, OpenAI, Gemini, any OpenAI-compatible API",
+      "mcp": null,
+      "price": "Free; pay your model provider",
+      "also": "Also ships gonka-cli (stdin/stdout)",
+      "note": "Coding agent powered by the Gonka decentralized GPU network.",
+      "stars": 1,
+      "pushed": "2026-12-15",
+      "archived": false,
+      "install": "npm install -g @gonkacode/gonka-code"
+    },
+    {
       "name": "goose",
       "url": "https://goose-docs.ai/",
       "repo": "aaif-goose/goose",

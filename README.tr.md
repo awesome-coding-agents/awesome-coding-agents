@@ -54,6 +54,7 @@ Bu README, İngilizce README'nin çevirisidir; içerdiği bilgiler İngilizce s�
 | [Droid](https://docs.factory.com/)                                                  | Factory'nin agent'ı; arka plan işleri için kalıcı bulut makineleri sunar.                                | Birden fazla sağlayıcı                                                           |  ✓  | Kendi modellerinizle ücretsiz; Pro $20/ay                           | Closed      |                                                             — | —          |
 | [FuXi](https://github.com/fuxicodex/Fuxi)                                           | Maliyete duyarlı yönlendirme ve sağlayıcı failover'ı olan tek Go binary'si.                              | FuXi tarafından yönetilen modeller veya kendi anahtarlarınız                     |  ✓  | Hesap gerekli                                                       | Closed      |                                                          3.2k | 2026-11-24 |
 | [Gemini CLI](https://geminicli.com/)                                                | 18 Haziran 2026'dan beri ücretsiz ve Google One kullanıcıları için yerini Antigravity CLI'ya bıraktı.    | Gemini                                                                           |  ✓  | Ücretli Google AI planları veya API anahtarı                        | Apache-2.0  |           [110k](https://github.com/google-gemini/gemini-cli) | 2026-12-14 |
+| [Gonka Code](https://github.com/mustafa8907-png/gonka-code)                         | Coding agent powered by the Gonka decentralized GPU network.                                             | Gonka brokers (BYOK), Anthropic, OpenAI, Gemini, any OpenAI-compatible API       |  —  | Free; pay your model provider                                       | MIT         |                                                             1 | 2026-12-15 |
 | [goose](https://goose-docs.ai/)                                                     | YAML tarifleri ve 70+ MCP eklentisi olan genel amaçlı agent.                                             | Yerel modeller dahil 85+ sağlayıcı                                               |  ✓  | Ücretsiz; model sağlayıcınıza ödeme yaparsınız                      | Apache-2.0  |                    [58k](https://github.com/aaif-goose/goose) | 2026-12-14 |
 | [Grok CLI](https://github.com/superagent-ai/grok-cli)                               | xAI tarafından yapılmamış bir topluluk projesi; skill'ler, sub-agent'lar ve hook'lar.                    | xAI Grok API                                                                     |  ✓  | Ücretsiz; xAI API anahtarı                                          | MIT         |                                                          3.5k | 2026-07-06 |
 | [Janus](https://github.com/janus-sh/Janus)                                          | pi üzerine kurulu; her isteği o anda çalışan en iyi ücretsiz modele yönlendirir.                         | OpenRouter, Gemini ve Groq üzerinden ücretsiz modeller                           |  —  | Ücretsiz                                                            | MIT         |                                                          6.6k | 2026-11-26 |
@@ -84,6 +85,7 @@ Bu README, İngilizce README'nin çevirisidir; içerdiği bilgiler İngilizce s�
 | DeepSeek Harness | Masaüstü uygulaması, web arayüzü                         |
 | Droid            | Masaüstü, web, mobil, Slack, Jira, CI                    |
 | Gemini CLI       | IDE entegrasyonu                                         |
+| Gonka Code       | Also ships gonka-cli (stdin/stdout)                      |
 | goose            | Masaüstü uygulaması, editörler için ACP                  |
 | Grok CLI         | Telegram ile uzaktan kontrol                             |
 | jcode            | Masaüstü ve iPhone betaları, bulut oturumları            |
@@ -212,6 +214,12 @@ curl -fsSL https://downloads.fuxicode.com/bootstrap.sh | bash
 
 ```sh
 npm install -g @google/gemini-cli
+```
+
+**Gonka Code**
+
+```sh
+npm install -g @gonkacode/gonka-code
 ```
 
 **goose**
