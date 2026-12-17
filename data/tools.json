@@ -92,6 +92,12 @@
           "stars": 28618,
           "pushed": "2026-12-15",
           "archived": false
+        },
+        {
+          "name": "ClickHouse Loom",
+          "repo": "ClickHouse/loom",
+          "url": "https://loom.clickhouse.com",
+          "desc": "Self-hosted memory server several agents share over MCP; lessons linked to code are flagged when that code changes."
         }
       ]
     },

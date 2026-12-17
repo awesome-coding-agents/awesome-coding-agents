@@ -323,6 +323,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [claude-mem](https://claude-mem.ai) ([repositorio](https://github.com/thedotmack/claude-mem)) ★ 123k - Mantiene el contexto entre sesiones para cualquier agente, capturando y comprimiendo lo que hizo.
 - [codegraph](https://github.com/colbymchenry/codegraph) ★ 80k - Grafo de conocimiento del código preindexado que se mantiene sincronizado, para Claude Code, Codex, Gemini, Cursor y OpenCode.
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) ★ 29k - Planes basados en archivos que sobreviven a fallos y a tareas de larga duración.
+- [ClickHouse Loom](https://loom.clickhouse.com) ([repositorio](https://github.com/ClickHouse/loom)) - Self-hosted memory server several agents share over MCP; lessons linked to code are flagged when that code changes.
 
 ### Skills, subagentes y plugins
 

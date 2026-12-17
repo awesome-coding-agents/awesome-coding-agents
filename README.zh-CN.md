@@ -323,6 +323,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [claude-mem](https://claude-mem.ai) ([仓库](https://github.com/thedotmack/claude-mem)) ★ 123k - 记录并压缩智能体的操作，为任何智能体跨会话保留上下文。
 - [codegraph](https://github.com/colbymchenry/codegraph) ★ 80k - 预先建立索引并保持同步的代码知识图谱，适用于 Claude Code、Codex、Gemini、Cursor 和 OpenCode。
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) ★ 29k - 基于文件的计划，在崩溃和长时间任务中也不会丢失。
+- [ClickHouse Loom](https://loom.clickhouse.com) ([仓库](https://github.com/ClickHouse/loom)) - Self-hosted memory server several agents share over MCP; lessons linked to code are flagged when that code changes.
 
 ### 技能、子智能体与插件
 
