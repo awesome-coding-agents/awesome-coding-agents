@@ -8,8 +8,8 @@
           "repo": "farion1231/cc-switch",
           "url": "https://ccswitch.io",
           "desc": "Desktop app to manage Claude Code, Codex, OpenCode, DeepSeek Harness and more from one place.",
-          "stars": 162039,
-          "pushed": "2026-12-17",
+          "stars": 162316,
+          "pushed": "2026-12-18",
           "archived": false
         },
         {
@@ -17,16 +17,16 @@
           "repo": "stablyai/orca",
           "url": "https://orca.dev",
           "desc": "Runs a fleet of agents (Claude Code, Codex, Grok and others) on your own subscriptions.",
-          "stars": 190741,
-          "pushed": "2026-12-17",
+          "stars": 193491,
+          "pushed": "2026-12-18",
           "archived": false
         },
         {
           "name": "Agent of Empires",
           "repo": "agent-of-empires/agent-of-empires",
           "desc": "Manage multiple Claude Code and OpenCode agents from a TUI or the web, including on mobile.",
-          "stars": 5504,
-          "pushed": "2026-12-17",
+          "stars": 5507,
+          "pushed": "2026-12-18",
           "archived": false
         },
         {
@@ -34,7 +34,7 @@
           "repo": "BloopAI/vibe-kanban",
           "url": "https://www.vibekanban.com/",
           "desc": "Kanban board that hands tasks to Claude Code, Codex or other agents.",
-          "stars": 29028,
+          "stars": 29039,
           "pushed": "2026-12-05",
           "archived": false
         },
@@ -43,7 +43,7 @@
           "repo": "zeronsh/zeron",
           "url": "https://zeron.sh",
           "desc": "Native control plane for Claude Code, Codex, Cursor, Devin and other agents.",
-          "stars": 3967,
+          "stars": 3979,
           "pushed": "2026-12-17",
           "archived": false
         },
@@ -51,7 +51,7 @@
           "name": "claude_codex_bridge",
           "repo": "SeemSeam/claude_codex_bridge",
           "desc": "One visible workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Copilot, pi and OpenCode.",
-          "stars": 3652,
+          "stars": 3653,
           "pushed": "2026-12-06",
           "archived": false
         },
@@ -59,8 +59,8 @@
           "name": "Agentrove",
           "repo": "Mng-dev-ai/agentrove",
           "desc": "Self-hosted workspace to run Claude Code, Codex, Copilot, Cursor, Grok and OpenCode.",
-          "stars": 353,
-          "pushed": "2026-12-17",
+          "stars": 354,
+          "pushed": "2026-12-18",
           "archived": false
         }
       ]
@@ -73,15 +73,15 @@
           "repo": "thedotmack/claude-mem",
           "url": "https://claude-mem.ai",
           "desc": "Keeps context across sessions for any agent by capturing and compressing what it did.",
-          "stars": 123190,
-          "pushed": "2026-12-17",
+          "stars": 123288,
+          "pushed": "2026-12-18",
           "archived": false
         },
         {
           "name": "codegraph",
           "repo": "colbymchenry/codegraph",
           "desc": "Pre-indexed code knowledge graph that stays in sync, for Claude Code, Codex, Gemini, Cursor and OpenCode.",
-          "stars": 80350,
+          "stars": 80402,
           "pushed": "2026-12-13",
           "archived": false
         },
@@ -89,7 +89,7 @@
           "name": "planning-with-files",
           "repo": "OthmanAdi/planning-with-files",
           "desc": "File-based plans that survive crashes and long-running tasks.",
-          "stars": 28637,
+          "stars": 28657,
           "pushed": "2026-12-17",
           "archived": false
         }
@@ -102,7 +102,7 @@
           "name": "wshobson/agents",
           "repo": "wshobson/agents",
           "desc": "Plugins, agents, skills and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity and Copilot.",
-          "stars": 43870,
+          "stars": 43906,
           "pushed": "2026-12-14",
           "archived": false
         },
@@ -110,7 +110,7 @@
           "name": "awesome-agent-skills",
           "repo": "VoltAgent/awesome-agent-skills",
           "desc": "Over 1,000 agent skills from official teams and the community.",
-          "stars": 38174,
+          "stars": 38205,
           "pushed": "2026-12-15",
           "archived": false
         },
@@ -119,15 +119,15 @@
           "repo": "affaan-m/ECC",
           "url": "https://ecc.tools",
           "desc": "Skills, memory and security add-ons for agent harnesses.",
-          "stars": 324123,
-          "pushed": "2026-12-17",
+          "stars": 324520,
+          "pushed": "2026-12-18",
           "archived": false
         },
         {
           "name": "agents-cli",
           "repo": "google/agents-cli",
           "desc": "CLI and skills from Google that teach any coding agent to build and deploy AI agents.",
-          "stars": 6598,
+          "stars": 6600,
           "pushed": "2026-12-09",
           "archived": false
         }
@@ -140,8 +140,8 @@
           "name": "cc-safety-net",
           "repo": "kenryu42/cc-safety-net",
           "desc": "Blocks destructive Git and file-system commands before an agent runs them.",
-          "stars": 2249,
-          "pushed": "2026-12-17",
+          "stars": 2255,
+          "pushed": "2026-12-18",
           "archived": false
         }
       ]
@@ -154,7 +154,7 @@
           "repo": "agentsmd/agents.md",
           "url": "https://agents.md",
           "desc": "Plain markdown file that tells any coding agent how to work in your repo.",
-          "stars": 26078,
+          "stars": 26100,
           "pushed": "2026-09-10",
           "archived": false
         },
@@ -163,8 +163,8 @@
           "repo": "modelcontextprotocol/servers",
           "url": "https://modelcontextprotocol.io",
           "desc": "Standard way to connect agents to tools and data; reference servers.",
-          "stars": 92957,
-          "pushed": "2026-12-13",
+          "stars": 92989,
+          "pushed": "2026-12-18",
           "archived": false
         },
         {
@@ -172,7 +172,7 @@
           "repo": "agentclientprotocol/agent-client-protocol",
           "url": "https://agentclientprotocol.com",
           "desc": "Lets editors such as Zed and JetBrains run any compatible agent.",
-          "stars": 4899,
+          "stars": 4906,
           "pushed": "2026-12-16",
           "archived": false
         }
