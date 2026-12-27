@@ -11,7 +11,7 @@
       "price": "Free, open source",
       "also": "IDE watch mode, browser",
       "note": "Maps your whole codebase and auto-commits each change to git.",
-      "stars": 50609,
+      "stars": 50620,
       "pushed": "2026-05-22",
       "archived": false,
       "install": "curl -LsSf https://aider.chat/install.sh | sh"
@@ -37,7 +37,7 @@
       "price": "Free plan; more with Google AI plans",
       "also": "Desktop app, IDE extensions, remote agents",
       "note": "Google's terminal client (`agy`) on the same engine as the Antigravity app.",
-      "stars": 3908,
+      "stars": 3917,
       "pushed": "2026-12-24",
       "archived": false,
       "install": "curl -fsSL https://antigravity.google/cli/install.sh | bash"
@@ -67,8 +67,8 @@
       "price": "Claude subscription or Anthropic Console account",
       "also": "VS Code, JetBrains, desktop, web, Slack",
       "note": "Plugins, skills, subagents and hooks; reads AGENTS.md.",
-      "stars": 160517,
-      "pushed": "2026-12-25",
+      "stars": 160627,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "curl -fsSL https://claude.ai/install.sh | bash"
     },
@@ -83,7 +83,7 @@
       "also": "Browser client, desktop app",
       "note": "Rust agent that needs no account and splits work across sub-agents.",
       "stars": 41312,
-      "pushed": "2026-12-26",
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "curl -fsSL https://codewhale.net/install.sh | sh"
     },
@@ -97,8 +97,8 @@
       "price": "ChatGPT Plus, Pro, Business, Edu or Enterprise, or API key",
       "also": "IDE extension, desktop app, Codex Web",
       "note": "OpenAI's local agent; supports skills and AGENTS.md.",
-      "stars": 140111,
-      "pushed": "2026-12-26",
+      "stars": 140222,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "npm install -g @openai/codex"
     },
@@ -112,7 +112,7 @@
       "price": "From $1/mo",
       "also": "Desktop app, cloud sandboxes, IDE extensions",
       "note": "Built for open models, with tool-call repair.",
-      "stars": 4335,
+      "stars": 4339,
       "pushed": "2026-11-27",
       "archived": false,
       "install": "npm i -g command-code"
@@ -127,7 +127,7 @@
       "price": "Copilot subscription",
       "also": "Cloud sessions, ACP for editors",
       "note": "GitHub's agent in the terminal; reads AGENTS.md, CLAUDE.md and GEMINI.md.",
-      "stars": 11615,
+      "stars": 11613,
       "pushed": "2026-12-26",
       "archived": false,
       "install": "npm install -g @github/copilot"
@@ -142,8 +142,8 @@
       "price": "Bring your own key",
       "also": "",
       "note": "Charm's single-binary agent with LSP support, on every major OS.",
-      "stars": 29870,
-      "pushed": "2026-12-26",
+      "stars": 29877,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "npm install -g @charmland/crush"
     },
@@ -157,7 +157,7 @@
       "price": "Free; DeepSeek API key",
       "also": "Desktop app, web UI",
       "note": "Developer preview where everything, including the UI, is a plugin.",
-      "stars": 300549,
+      "stars": 300964,
       "pushed": "2026-12-26",
       "archived": false,
       "install": "npx @deepseek-ai/dsh web"
@@ -197,7 +197,7 @@
       "price": "Paid Google AI plans or API key",
       "also": "IDE integration",
       "note": "Replaced by Antigravity CLI for unpaid and Google One users since June 18, 2026.",
-      "stars": 110280,
+      "stars": 110304,
       "pushed": "2026-12-24",
       "archived": false,
       "install": "npm install -g @google/gemini-cli"
@@ -212,7 +212,7 @@
       "price": "Free; pay your model provider",
       "also": "Desktop app, ACP for editors",
       "note": "General-purpose agent with YAML recipes and 70+ MCP extensions.",
-      "stars": 58248,
+      "stars": 58272,
       "pushed": "2026-12-25",
       "archived": false,
       "install": "curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash"
@@ -257,8 +257,8 @@
       "price": "From $10/mo, includes $40 credit",
       "also": "Desktop and iPhone betas, cloud sessions",
       "note": "Rust harness for running many agents in parallel with little memory.",
-      "stars": 24120,
-      "pushed": "2026-12-26",
+      "stars": 24161,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "curl -fsSL https://jcode.sh/install | bash"
     },
@@ -283,8 +283,8 @@
       "price": "Kimi membership",
       "also": "Desktop app, VS Code, web",
       "note": "Replaces the archived Python Kimi CLI.",
-      "stars": 8495,
-      "pushed": "2026-12-26",
+      "stars": 8498,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "curl -fsSL https://code.kimi.ai/kimi-code/install.sh | bash"
     },
@@ -298,7 +298,7 @@
       "price": "Included in your Mistral plan, with plan limits",
       "also": "VS Code, web, desktop",
       "note": "Asks before risky actions.",
-      "stars": 5775,
+      "stars": 5785,
       "pushed": "2026-12-23",
       "archived": false,
       "install": "curl -LsSf https://mistral.ai/vibe/install.sh | bash"
@@ -313,8 +313,8 @@
       "price": "Free; bring your key",
       "also": "ACP for editors",
       "note": "Rust agent tuned for low-cost models; can emulate other agents' harnesses.",
-      "stars": 69124,
-      "pushed": "2026-12-22",
+      "stars": 69125,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "curl -fsSL https://www.openinterpreter.com/install | sh"
     },
@@ -328,8 +328,8 @@
       "price": "Free; optional OpenCode Go $10/mo",
       "also": "Desktop app, web",
       "note": "Open source agent with plugins and custom commands.",
-      "stars": 236475,
-      "pushed": "2026-12-26",
+      "stars": 236746,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "curl -fsSL https://opencode.ai/v2/install | bash"
     },
@@ -343,7 +343,7 @@
       "price": "Free; subscription or API key",
       "also": "SDK, RPC mode",
       "note": "Minimal harness; leaves out sub-agents and plan mode on purpose.",
-      "stars": 129766,
+      "stars": 129907,
       "pushed": "2026-12-26",
       "archived": false,
       "install": "curl -fsSL https://pi.dev/install.sh | sh"
@@ -358,8 +358,8 @@
       "price": "Qwen Plus or Pro subscription, or API key",
       "also": "VS Code (beta), Zed, JetBrains",
       "note": "Skills, sub-agents and hooks.",
-      "stars": 31593,
-      "pushed": "2026-12-26",
+      "stars": 31608,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash"
     },
@@ -373,7 +373,7 @@
       "price": "Free plan with your own key; paid plans",
       "also": "Warp terminal, cloud agents",
       "note": "Agent CLI plus local and cloud sub-agents.",
-      "stars": 66443,
+      "stars": 66447,
       "pushed": "2026-12-26",
       "archived": false,
       "install": "curl -fsSL https://app.warp.dev/download/agent-cli | bash"
@@ -390,7 +390,7 @@
       "price": "Free; pay for inference or bring your key; ClinePass $9.99/mo",
       "also": "VS Code, JetBrains, CLI, desktop",
       "note": "Every action needs your approval.",
-      "stars": 72370,
+      "stars": 72389,
       "pushed": "2026-12-23",
       "archived": false,
       "install": "npm i -g cline"
@@ -426,8 +426,8 @@
       "price": "Provider rates with zero markup",
       "also": "VS Code, JetBrains, CLI, desktop, cloud",
       "note": "Its CLI is a fork of OpenCode.",
-      "stars": 28409,
-      "pushed": "2026-12-26",
+      "stars": 28412,
+      "pushed": "2026-12-27",
       "archived": false,
       "install": "npm install -g @kilocode/cli"
     },
@@ -456,7 +456,7 @@
       "price": "Free with your own keys; Pro $10/mo",
       "also": "Runs external agents over ACP",
       "note": "Native editor that runs several agent threads in parallel.",
-      "stars": 97648,
+      "stars": 97694,
       "pushed": "2026-12-26",
       "archived": false
     },
@@ -470,8 +470,8 @@
       "price": "Not stated",
       "also": "VS Code",
       "note": "Community continuation of Roo Code, with Code, Architect, Ask and Debug modes.",
-      "stars": 2217,
-      "pushed": "2026-12-26",
+      "stars": 2218,
+      "pushed": "2026-12-27",
       "archived": false
     }
   ],
@@ -506,8 +506,8 @@
       "price": "Free and open source; free hosted tier",
       "also": "Self-hosted Agent Canvas, SDK",
       "note": "Runs agents on local, Docker, VM or cloud backends.",
-      "stars": 96409,
-      "pushed": "2026-12-26",
+      "stars": 96467,
+      "pushed": "2026-12-27",
       "archived": false
     },
     {
@@ -560,8 +560,8 @@
       "price": "Compute from $0.60/hour plus model usage",
       "also": "Web, `kilo cloud`, webhooks, schedules",
       "note": "Runs in an isolated Linux container and can commit and push for you.",
-      "stars": 28409,
-      "pushed": "2026-12-26",
+      "stars": 28412,
+      "pushed": "2026-12-27",
       "archived": false
     }
   ],
@@ -637,5 +637,5 @@
       "source": "https://aws.amazon.com/q/developer"
     }
   ],
-  "refreshed": "2026-12-26"
+  "refreshed": "2026-12-27"
 }
