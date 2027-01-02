@@ -323,6 +323,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [claude-mem](https://claude-mem.ai) ([仓库](https://github.com/thedotmack/claude-mem)) ★ 125k - 记录并压缩智能体的操作，为任何智能体跨会话保留上下文。
 - [codegraph](https://github.com/colbymchenry/codegraph) ★ 82k - 预先建立索引并保持同步的代码知识图谱，适用于 Claude Code、Codex、Gemini、Cursor 和 OpenCode。
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) ★ 29k - 基于文件的计划，在崩溃和长时间任务中也不会丢失。
+- [Strata Sample](https://github.com/Zerokool1986/Strata-sample) ★ 1 - Plain-Markdown knowledge store in the repo for any file-capable coding agent, with status and provenance on each entry and superseded facts kept readable. Free sample under a custom license, not OSI open source.
 
 ### 技能、子智能体与插件
 

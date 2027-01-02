@@ -323,6 +323,7 @@ curl -fsSL https://app.warp.dev/download/agent-cli | bash
 - [claude-mem](https://claude-mem.ai) ([repositorio](https://github.com/thedotmack/claude-mem)) ★ 125k - Mantiene el contexto entre sesiones para cualquier agente, capturando y comprimiendo lo que hizo.
 - [codegraph](https://github.com/colbymchenry/codegraph) ★ 82k - Grafo de conocimiento del código preindexado que se mantiene sincronizado, para Claude Code, Codex, Gemini, Cursor y OpenCode.
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) ★ 29k - Planes basados en archivos que sobreviven a fallos y a tareas de larga duración.
+- [Strata Sample](https://github.com/Zerokool1986/Strata-sample) ★ 1 - Plain-Markdown knowledge store in the repo for any file-capable coding agent, with status and provenance on each entry and superseded facts kept readable. Free sample under a custom license, not OSI open source.
 
 ### Skills, subagentes y plugins
 

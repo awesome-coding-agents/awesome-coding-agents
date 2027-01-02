@@ -92,6 +92,14 @@
           "stars": 28925,
           "pushed": "2027-01-02",
           "archived": false
+        },
+        {
+          "name": "Strata Sample",
+          "repo": "Zerokool1986/Strata-sample",
+          "desc": "Plain-Markdown knowledge store in the repo for any file-capable coding agent, with status and provenance on each entry and superseded facts kept readable. Free sample under a custom license, not OSI open source.",
+          "stars": 1,
+          "pushed": "2027-01-01",
+          "archived": false
         }
       ]
     },
